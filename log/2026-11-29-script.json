@@ -1,0 +1,468 @@
+{
+ "keyword": "sound",
+ "hook": {
+  "screen": "COPY ANY SOUND",
+  "text": "What if, for only 24 hours, you copied any sound?",
+  "shots": [
+   {
+    "bg": "sky_day",
+    "cam": "push",
+    "focus": [
+     0.45,
+     0.6
+    ],
+    "actors": [
+     {
+      "art": "person",
+      "at": [
+       0.3,
+       0.62
+      ],
+      "size": 0.4,
+      "color": "#ffd21a",
+      "pose": "arms_up",
+      "shake": 0.03
+     },
+     {
+      "art": "1f3b5",
+      "at": [
+       0.36,
+       0.4
+      ],
+      "to": [
+       0.9,
+       0.3
+      ],
+      "size": 0.13,
+      "count": 4,
+      "spread": 0.12,
+      "ease": "out",
+      "spin": 60
+     },
+     {
+      "art": "person",
+      "at": [
+       0.78,
+       0.64
+      ],
+      "size": 0.22,
+      "color": "#3d8bfd",
+      "pose": "fall",
+      "flip": true
+     },
+     {
+      "art": "person",
+      "at": [
+       0.9,
+       0.65
+      ],
+      "size": 0.2,
+      "color": "#40c977",
+      "pose": "arms_up",
+      "flip": true,
+      "shake": 0.06
+     },
+     {
+      "art": "1f415",
+      "at": [
+       0.85,
+       0.74
+      ],
+      "to": [
+       0.62,
+       0.74
+      ],
+      "size": 0.2,
+      "count": 3,
+      "spread": 0.1,
+      "ease": "out",
+      "flip": true
+     }
+    ],
+    "fx": [
+     {
+      "name": "freeze",
+      "t": 0.0,
+      "amount": 0.25
+     },
+     {
+      "name": "shockwave",
+      "t": 0.1,
+      "at": [
+       0.34,
+       0.45
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "beats": [
+  {
+   "text": "Hour one. You bark once, and every dog on the street runs at you.",
+   "shots": [
+    {
+     "bg": "ground",
+     "cam": "tilt_down",
+     "pop": "WOOF",
+     "actors": [
+      {
+       "art": "person",
+       "at": [
+        0.2,
+        0.6
+       ],
+       "size": 0.34,
+       "color": "#ffd21a",
+       "pose": "stand"
+      },
+      {
+       "art": "1f415",
+       "at": [
+        0.95,
+        0.74
+       ],
+       "to": [
+        0.45,
+        0.74
+       ],
+       "size": 0.2,
+       "count": 4,
+       "spread": 0.2,
+       "ease": "out",
+       "flip": true,
+       "trail": "smoke"
+      }
+     ],
+     "fx": []
+    },
+    {
+     "bg": "city_day",
+     "cam": "pan_r",
+     "counter": {
+      "from": 0,
+      "to": 30,
+      "unit": "DOGS"
+     },
+     "actors": [
+      {
+       "art": "person",
+       "at": [
+        0.55,
+        0.62
+       ],
+       "size": 0.32,
+       "color": "#ffd21a",
+       "pose": "run",
+       "to": [
+        1.15,
+        0.62
+       ],
+       "ease": "in"
+      },
+      {
+       "art": "1f415",
+       "at": [
+        0.05,
+        0.74
+       ],
+       "to": [
+        0.85,
+        0.74
+       ],
+       "size": 0.2,
+       "count": 8,
+       "spread": 0.25,
+       "ease": "in",
+       "delay": 0.0
+      }
+     ],
+     "fx": [
+      {
+       "name": "speedlines",
+       "t": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Hour six. You copy a ringtone on the train, and forty strangers grab their phones.",
+   "shots": [
+    {
+     "bg": "city_night",
+     "cam": "pan_l",
+     "pop": "RING RING",
+     "actors": [
+      {
+       "art": "person",
+       "at": [
+        0.2,
+        0.62
+       ],
+       "size": 0.32,
+       "color": "#ffd21a",
+       "pose": "stand",
+       "bob": 0.3
+      },
+      {
+       "art": "person",
+       "at": [
+        0.68,
+        0.66
+       ],
+       "size": 0.2,
+       "color": "#3d8bfd",
+       "pose": "stand",
+       "count": 4,
+       "spread": 0.18
+      },
+      {
+       "art": "1f4f1",
+       "at": [
+        0.68,
+        0.5
+       ],
+       "to": [
+        0.68,
+        0.42
+       ],
+       "size": 0.12,
+       "count": 4,
+       "spread": 0.18,
+       "appear": 0.25,
+       "enter": "pop"
+      }
+     ]
+    },
+    {
+     "bg": "sunset",
+     "cam": "tilt_up",
+     "counter": {
+      "from": 0,
+      "to": 40,
+      "unit": "PHONES"
+     },
+     "actors": [
+      {
+       "art": "1f4f1",
+       "at": [
+        0.5,
+        1.1
+       ],
+       "to": [
+        0.5,
+        0.25
+       ],
+       "size": 0.15,
+       "count": 10,
+       "spread": 0.4,
+       "spin": 120,
+       "ease": "out"
+      },
+      {
+       "art": "person",
+       "at": [
+        0.25,
+        0.64
+       ],
+       "size": 0.3,
+       "color": "#ffd21a",
+       "pose": "arms_up",
+       "shake": 0.04
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Hour fifteen. At the beach, you copy a whale song. Far out at sea, something huge sings back.",
+   "shots": [
+    {
+     "bg": "ocean",
+     "cam": "pan_r",
+     "pop": "HELLO?",
+     "actors": [
+      {
+       "art": "person",
+       "at": [
+        0.18,
+        0.62
+       ],
+       "size": 0.3,
+       "color": "#ffd21a",
+       "pose": "arms_up"
+      },
+      {
+       "art": "1f3b6",
+       "at": [
+        0.25,
+        0.42
+       ],
+       "to": [
+        0.95,
+        0.5
+       ],
+       "size": 0.13,
+       "count": 4,
+       "spread": 0.1,
+       "ease": "linear",
+       "spin": 40
+      }
+     ]
+    },
+    {
+     "bg": "deep",
+     "cam": "push",
+     "pop": "IT ANSWERED",
+     "actors": [
+      {
+       "art": "1f40b",
+       "at": [
+        0.5,
+        0.75
+       ],
+       "to": [
+        0.5,
+        0.45
+       ],
+       "size": 0.3,
+       "size_to": 0.6,
+       "ease": "out",
+       "flip": true
+      },
+      {
+       "art": "1f3b6",
+       "at": [
+        0.5,
+        0.4
+       ],
+       "to": [
+        0.5,
+        0.05
+       ],
+       "size": 0.1,
+       "count": 3,
+       "spread": 0.2,
+       "delay": 0.3,
+       "spin": 40
+      }
+     ],
+     "fx": [
+      "bubbles",
+      {
+       "name": "shockwave",
+       "t": 0.5,
+       "at": [
+        0.5,
+        0.45
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Hour twenty three. Behind you, someone speaks in your exact voice. It's your parrot, and it says",
+   "shots": [
+    {
+     "bg": "sky_night",
+     "cam": "static",
+     "pop": "YOUR VOICE",
+     "actors": [
+      {
+       "art": "person",
+       "at": [
+        0.35,
+        0.62
+       ],
+       "size": 0.36,
+       "color": "#ffd21a",
+       "pose": "stand",
+       "shake": 0.05,
+       "delay": 0.4
+      },
+      {
+       "art": "1f99c",
+       "at": [
+        0.78,
+        0.45
+       ],
+       "size": 0.2,
+       "appear": 0.3,
+       "enter": "fade",
+       "glow": "#7fd8ff",
+       "flip": true
+      }
+     ],
+     "fx": [
+      {
+       "name": "dark",
+       "t": 0.0,
+       "amount": 0.3
+      }
+     ]
+    },
+    {
+     "bg": "city_day",
+     "cam": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "actors": [
+      {
+       "art": "person",
+       "at": [
+        0.25,
+        0.64
+       ],
+       "size": 0.28,
+       "color": "#ffd21a",
+       "pose": "fall"
+      },
+      {
+       "art": "1f99c",
+       "at": [
+        0.65,
+        0.45
+       ],
+       "size": 0.25,
+       "size_to": 0.42,
+       "ease": "out",
+       "flip": true,
+       "bob": 0.4
+      },
+      {
+       "art": "1f4ac",
+       "at": [
+        0.75,
+        0.22
+       ],
+       "size": 0.1,
+       "size_to": 0.16,
+       "appear": 0.3,
+       "enter": "pop"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "ask": "Would you take this power? YES or NO",
+ "youtube": {
+  "title": "What If You Could Copy Any Sound? #shorts",
+  "description": "Would you take this power? YES or NO\nWhat if, for only 24 hours, you copied any sound? Dogs, phones, a whale, and then something copies you. New What If every day.\n#whatif #whatifyou #superpower #sound #shorts",
+  "tags": [
+   "what if",
+   "what if you",
+   "copy any sound",
+   "sound",
+   "what if you could copy any sound",
+   "superpower",
+   "24 hours",
+   "shorts"
+  ],
+  "category": "ENTERTAINMENT"
+ }
+}
