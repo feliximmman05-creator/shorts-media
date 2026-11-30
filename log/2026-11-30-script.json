@@ -1,0 +1,514 @@
+{
+ "keyword": "mute",
+ "hook": {
+  "screen": "TEN SECONDS. SILENCE.",
+  "text": "What if, for only 10 seconds, you could mute anyone?",
+  "shots": [
+   {
+    "bg": "city_night",
+    "cam": "pull",
+    "focus": [
+     0.55,
+     0.6
+    ],
+    "actors": [
+     {
+      "art": "person",
+      "at": [
+       0.24,
+       0.64
+      ],
+      "size": 0.42,
+      "color": "#ffd21a",
+      "pose": "arms_up"
+     },
+     {
+      "art": "person",
+      "at": [
+       0.66,
+       0.63
+      ],
+      "size": 0.3,
+      "color": "#e5484d",
+      "pose": "arms_up",
+      "flip": true,
+      "shake": 0.05
+     },
+     {
+      "art": "1f4e2",
+      "at": [
+       0.8,
+       0.47
+      ],
+      "size": 0.13,
+      "flip": true,
+      "shake": 0.04
+     },
+     {
+      "art": "1f507",
+      "at": [
+       0.66,
+       0.4
+      ],
+      "size": 0.17,
+      "size_to": 0.2,
+      "ease": "out",
+      "over": 0.3,
+      "glow": "#7fd8ff",
+      "bob": 0.3
+     },
+     {
+      "art": "person",
+      "at": [
+       0.88,
+       0.68
+      ],
+      "size": 0.2,
+      "color": "#3d8bfd",
+      "pose": "stand",
+      "flip": true
+     },
+     {
+      "art": "person",
+      "at": [
+       0.45,
+       0.69
+      ],
+      "size": 0.18,
+      "color": "#40c977",
+      "pose": "stand"
+     }
+    ],
+    "fx": [
+     {
+      "name": "freeze",
+      "t": 0.0,
+      "amount": 0.2
+     },
+     {
+      "name": "shockwave",
+      "t": 0.05,
+      "at": [
+       0.72,
+       0.3
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "beats": [
+  {
+   "text": "The guy yelling on the bus? Muted. His mouth keeps moving. Nobody knows why.",
+   "shots": [
+    {
+     "bg": "city_day",
+     "cam": "push",
+     "pop": "NOT A SOUND",
+     "actors": [
+      {
+       "art": "1f68c",
+       "at": [
+        1.2,
+        0.6
+       ],
+       "to": [
+        0.55,
+        0.6
+       ],
+       "size": 0.6,
+       "ease": "out",
+       "over": 0.4
+      },
+      {
+       "art": "person",
+       "at": [
+        0.55,
+        0.63
+       ],
+       "size": 0.26,
+       "color": "#e5484d",
+       "pose": "arms_up",
+       "appear": 0.35,
+       "enter": "pop",
+       "shake": 0.06
+      },
+      {
+       "art": "1f507",
+       "at": [
+        0.55,
+        0.38
+       ],
+       "size": 0.13,
+       "appear": 0.45,
+       "enter": "pop",
+       "bob": 0.3
+      },
+      {
+       "art": "person",
+       "at": [
+        0.15,
+        0.66
+       ],
+       "size": 0.3,
+       "color": "#ffd21a",
+       "pose": "stand"
+      }
+     ]
+    },
+    {
+     "bg": "city_night",
+     "cam": "pan_l",
+     "pop": "WHAT?!",
+     "actors": [
+      {
+       "art": "person",
+       "at": [
+        0.45,
+        0.65
+       ],
+       "size": 0.22,
+       "color": "#3d8bfd",
+       "pose": "stand"
+      },
+      {
+       "art": "person",
+       "at": [
+        0.65,
+        0.66
+       ],
+       "size": 0.2,
+       "color": "#40c977",
+       "pose": "stand",
+       "flip": true
+      },
+      {
+       "art": "person",
+       "at": [
+        0.85,
+        0.65
+       ],
+       "size": 0.22,
+       "color": "#8e4ec6",
+       "pose": "stand",
+       "flip": true
+      },
+      {
+       "art": "2753",
+       "at": [
+        0.65,
+        0.5
+       ],
+       "to": [
+        0.65,
+        0.36
+       ],
+       "size": 0.09,
+       "count": 3,
+       "spread": 0.22,
+       "spin": 40,
+       "ease": "out"
+      },
+      {
+       "art": "person",
+       "at": [
+        0.15,
+        0.66
+       ],
+       "size": 0.3,
+       "color": "#ffd21a",
+       "pose": "arms_up",
+       "bob": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "So you mute a barking dog. A screaming car alarm. Then your whole street.",
+   "shots": [
+    {
+     "bg": "ground",
+     "cam": "tilt_down",
+     "pop": "BARK... OFF",
+     "actors": [
+      {
+       "art": "person",
+       "at": [
+        0.2,
+        0.62
+       ],
+       "size": 0.32,
+       "color": "#ffd21a",
+       "pose": "stand"
+      },
+      {
+       "art": "1f415",
+       "at": [
+        0.7,
+        0.74
+       ],
+       "size": 0.24,
+       "flip": true,
+       "shake": 0.05
+      },
+      {
+       "art": "1f507",
+       "at": [
+        0.7,
+        0.55
+       ],
+       "size": 0.06,
+       "size_to": 0.13,
+       "delay": 0.4,
+       "over": 0.2,
+       "ease": "out"
+      }
+     ]
+    },
+    {
+     "bg": "storm",
+     "cam": "pan_r",
+     "counter": {
+      "from": 1,
+      "to": 30,
+      "unit": "MUTED"
+     },
+     "actors": [
+      {
+       "art": "1f6a8",
+       "at": [
+        0.3,
+        0.7
+       ],
+       "size": 0.14,
+       "count": 3,
+       "spread": 0.3,
+       "shake": 0.05
+      },
+      {
+       "art": "1f507",
+       "at": [
+        0.5,
+        1.1
+       ],
+       "to": [
+        0.5,
+        0.35
+       ],
+       "size": 0.1,
+       "count": 8,
+       "spread": 0.4,
+       "ease": "out",
+       "spin": 30
+      },
+      {
+       "art": "person",
+       "at": [
+        0.8,
+        0.64
+       ],
+       "size": 0.3,
+       "color": "#ffd21a",
+       "pose": "arms_up",
+       "flip": true
+      }
+     ],
+     "fx": [
+      "rain"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Then the whole city. It's quieter than the quietest room on Earth, and you hear your own heartbeat.",
+   "shots": [
+    {
+     "bg": "city_day",
+     "cam": "pull",
+     "pop": "WHOLE CITY",
+     "actors": [
+      {
+       "art": "1f507",
+       "at": [
+        0.5,
+        0.35
+       ],
+       "size": 0.08,
+       "size_to": 0.35,
+       "ease": "out",
+       "over": 0.5,
+       "glow": "#7fd8ff"
+      },
+      {
+       "art": "person",
+       "at": [
+        0.2,
+        0.72
+       ],
+       "size": 0.25,
+       "color": "#ffd21a",
+       "pose": "arms_up"
+      }
+     ],
+     "fx": [
+      {
+       "name": "shockwave",
+       "t": 0.3,
+       "at": [
+        0.5,
+        0.35
+       ]
+      },
+      {
+       "name": "freeze",
+       "t": 0.4,
+       "amount": 0.3
+      }
+     ]
+    },
+    {
+     "bg": "sky_night",
+     "cam": "push",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "pop": "THUMP THUMP",
+     "actors": [
+      {
+       "art": "person",
+       "at": [
+        0.5,
+        0.66
+       ],
+       "size": 0.42,
+       "color": "#ffd21a",
+       "pose": "stand"
+      },
+      {
+       "art": "2764",
+       "at": [
+        0.5,
+        0.36
+       ],
+       "size": 0.12,
+       "size_to": 0.2,
+       "ease": "inout",
+       "bob": 0.6,
+       "glow": "#ff4d6d"
+      }
+     ],
+     "fx": [
+      {
+       "name": "dark",
+       "t": 0.0,
+       "amount": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Then you try to talk, and nothing comes out. Someone else can mute too. And they just whispered",
+   "shots": [
+    {
+     "bg": "city_night",
+     "cam": "static",
+     "pop": "NO VOICE",
+     "actors": [
+      {
+       "art": "person",
+       "at": [
+        0.35,
+        0.64
+       ],
+       "size": 0.4,
+       "color": "#ffd21a",
+       "pose": "arms_up",
+       "shake": 0.05
+      },
+      {
+       "art": "1f507",
+       "at": [
+        0.35,
+        0.36
+       ],
+       "size": 0.07,
+       "size_to": 0.15,
+       "delay": 0.3,
+       "over": 0.2,
+       "ease": "out",
+       "glow": "#ff4d6d"
+      }
+     ],
+     "fx": [
+      {
+       "name": "lights_out",
+       "t": 0.2
+      }
+     ]
+    },
+    {
+     "bg": "ice",
+     "cam": "pan_l",
+     "actors": [
+      {
+       "art": "person",
+       "at": [
+        0.25,
+        0.65
+       ],
+       "size": 0.32,
+       "color": "#ffd21a",
+       "pose": "fall"
+      },
+      {
+       "art": "person",
+       "at": [
+        1.1,
+        0.63
+       ],
+       "to": [
+        0.72,
+        0.63
+       ],
+       "size": 0.36,
+       "color": "#8e4ec6",
+       "pose": "stand",
+       "flip": true,
+       "ease": "out"
+      },
+      {
+       "art": "1f92b",
+       "at": [
+        0.72,
+        0.38
+       ],
+       "size": 0.08,
+       "size_to": 0.15,
+       "appear": 0.4,
+       "enter": "pop"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "ask": "Would you take this power? YES or NO",
+ "youtube": {
+  "title": "What If You Could Mute Anyone for 10 Seconds? #shorts",
+  "description": "Would you take this power? YES or NO\nWhat if, for only 10 seconds, you could mute anyone? The loud guy, the dog, the whole city... then someone mutes you. New What If every day.\n#whatif #whatifyou #superpower #mute #shorts",
+  "tags": [
+   "what if",
+   "what if you",
+   "mute anyone",
+   "mute",
+   "what if you could mute anyone",
+   "superpower",
+   "10 seconds",
+   "shorts"
+  ],
+  "category": "ENTERTAINMENT"
+ }
+}
