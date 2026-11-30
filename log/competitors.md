@@ -23,4 +23,4 @@ The daily run adds new ones here when it finds channels with fast-growing Shorts
 - Stickadox (12.9K subs) | two What If You Shorts in one week: 'What If You Were 1000 Feet Tall' 15.6K / 39 comments, 'What If You Had an IQ of 1,000,000,000' 13.4K / 46 comments (vidIQ 2026-11-27); high comment rate | added 2026-11-27
 - op xx (YouTube, 47K subs): 'If I Could See the Future' 312K in ~2 days (2026-11-26); one-power future-sight Shorts. Added 2026-11-28.
 - GenAnimations (80-100 subs) | two 'What If You Could See Everyone's...' animated Shorts in 2 days: 'Next Life' 29K, 'Gamertag' 17K (vidIQ 2026-11-29); see-hidden-info powers on a tiny channel | added 2026-11-29
-- @DoozyAnimation (Doozy Animation, ~70 subs): animated 20-second 'What If You...' Shorts; 'Folded Paper 42 Times' 167K (11-26) -> 489,593 (11-30). Seen twice; short, one-question, zero-context format like ours. Added 2026-11-30.
+- Doozy Animation (~70 subs, @handle not verified): animated 20-second 'What If You...' Shorts; 'Folded Paper 42 Times' 167K (11-26) -> 489,593 (11-30). Seen twice; short, one-question, zero-context format like ours. Added 2026-11-30.
