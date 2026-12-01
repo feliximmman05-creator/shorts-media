@@ -1,0 +1,88 @@
+{
+ "keyword": "weather",
+ "hook": {
+  "screen": "SNOW ON COMMAND",
+  "text": "What if, for only 24 hours, you controlled the weather?",
+  "shots": [
+   {"bg": "city_day", "cam": "push", "focus": [0.4, 0.6],
+    "actors": [
+     {"art": "person", "at": [0.3, 0.64], "size": 0.42, "color": "#ffd21a", "pose": "arms_up"},
+     {"art": "2744", "at": [0.3, 0.42], "to": [0.6, 0.15], "size": 0.1, "count": 7, "spread": 0.3, "spin": 90, "ease": "out", "glow": "#bfe9ff"},
+     {"art": "person", "at": [0.62, 0.67], "size": 0.24, "color": "#3d8bfd", "pose": "stand", "flip": true},
+     {"art": "person", "at": [0.76, 0.68], "size": 0.22, "color": "#40c977", "pose": "arms_up", "flip": true},
+     {"art": "person", "at": [0.9, 0.67], "size": 0.23, "color": "#e5484d", "pose": "stand", "flip": true}
+    ],
+    "fx": [{"name": "snow", "t": -0.5}, {"name": "freeze", "t": 0.0, "amount": 0.2}]}
+  ]
+ },
+ "beats": [
+  {"text": "Your street gets snow. Only your street. School calls a snow day.",
+   "shots": [
+    {"bg": "ice", "cam": "pan_r", "pop": "SNOW: 1 STREET",
+     "actors": [
+      {"art": "person", "at": [0.25, 0.66], "size": 0.32, "color": "#ffd21a", "pose": "stand"},
+      {"art": "2603", "at": [0.65, 0.68], "size": 0.08, "size_to": 0.3, "ease": "out", "over": 0.5}
+     ],
+     "fx": ["snow"]},
+    {"bg": "sky_day", "cam": "tilt_up", "pop": "NO SCHOOL",
+     "actors": [
+      {"art": "1f3eb", "at": [0.7, 0.55], "size": 0.4},
+      {"art": "person", "at": [0.62, 0.72], "to": [0.15, 0.72], "size": 0.16, "color": "#3d8bfd", "pose": "run", "count": 5, "spread": 0.12, "flip": true},
+      {"art": "person", "at": [0.3, 0.7], "size": 0.3, "color": "#ffd21a", "pose": "arms_up", "bob": 0.4}
+     ],
+     "fx": ["snow"]}
+   ]},
+  {"text": "The guy who cut the line? A tiny rain cloud follows him home.",
+   "shots": [
+    {"bg": "city_day", "cam": "static", "pop": "PERSONAL CLOUD",
+     "actors": [
+      {"art": "person", "at": [0.2, 0.66], "size": 0.32, "color": "#ffd21a", "pose": "stand"},
+      {"art": "person", "at": [0.62, 0.67], "size": 0.28, "color": "#e5484d", "pose": "stand", "shake": 0.03},
+      {"art": "1f327", "at": [0.62, -0.1], "to": [0.62, 0.38], "size": 0.2, "ease": "out", "over": 0.35, "bob": 0.3}
+     ]},
+    {"bg": "sunset", "cam": "pan_l",  "pop": "STILL RAINING",
+     "actors": [
+      {"art": "person", "at": [0.15, 0.68], "to": [0.85, 0.68], "size": 0.26, "color": "#e5484d", "pose": "run", "ease": "linear"},
+      {"art": "1f327", "at": [0.15, 0.42], "to": [0.85, 0.42], "size": 0.18, "ease": "linear"},
+      {"art": "1f4a7", "at": [0.5, 0.5], "to": [0.5, 0.75], "size": 0.05, "count": 6, "spread": 0.3, "ease": "in"}
+     ]}
+   ]},
+  {"text": "Then you get mad once, and a storm covers the whole city. Your words don't change the weather. Your mood does.",
+   "shots": [
+    {"bg": "storm", "cam": "push", "pop": "UH OH",
+     "actors": [
+      {"art": "person", "at": [0.5, 0.68], "size": 0.36, "color": "#ffd21a", "pose": "arms_up", "shake": 0.06}
+     ],
+     "fx": ["rain", {"name": "lightning", "t": 0.25}, {"name": "shake", "t": 0.3}]},
+    {"bg": "city_night", "cam": "pull", "pop": "MOOD = WEATHER",
+     "actors": [
+      {"art": "person", "at": [0.45, 0.66], "size": 0.4, "color": "#ffd21a", "pose": "stand"},
+      {"art": "1f329", "at": [0.45, 0.36], "size": 0.12, "size_to": 0.2, "ease": "inout", "bob": 0.5}
+     ],
+     "fx": [{"name": "lights_out", "t": 0.3}]}
+   ]},
+  {"text": "So you stay calm for twenty three hours. Then your crush smiles, it snows in July, and everyone asks",
+   "shots": [
+    {"bg": "sky_night", "cam": "tilt_down", "counter": {"from": 0, "to": 23, "unit": "HOURS CALM"},
+     "actors": [
+      {"art": "person", "at": [0.5, 0.68], "size": 0.34, "color": "#ffd21a", "pose": "float", "bob": 0.4}
+     ],
+     "fx": ["aurora"]},
+    {"bg": "city_day", "cam": "push", "focus": [0.45, 0.55], "pop": "HERE WE GO",
+     "actors": [
+      {"art": "person", "at": [0.3, 0.64], "size": 0.4, "color": "#ffd21a", "pose": "arms_up"},
+      {"art": "person", "at": [0.72, 0.66], "size": 0.3, "color": "#ff6fb1", "pose": "stand", "flip": true},
+      {"art": "2764", "at": [0.5, 0.45], "size": 0.06, "size_to": 0.16, "ease": "out", "over": 0.3, "glow": "#ff4d6d"},
+      {"art": "2744", "at": [0.5, -0.1], "to": [0.5, 0.4], "size": 0.08, "count": 6, "spread": 0.35, "spin": 60, "delay": 0.4, "over": 0.6}
+     ],
+     "fx": [{"name": "snow", "t": 0.45}]}
+   ]}
+ ],
+ "ask": "Would you use it or hide it?",
+ "youtube": {
+  "title": "What If You Could Control the Weather for 24 Hours? #shorts",
+  "description": "Would you use it or hide it?\nWhat if, for only 24 hours, you controlled the weather? Snow on your street, a rain cloud on the line cutter... then it starts following your mood. New What If every day.\n#whatif #whatifyou #superpower #weather #shorts",
+  "tags": ["what if", "what if you", "control the weather", "weather", "what if you could control the weather", "superpower", "24 hours", "shorts"],
+  "category": "ENTERTAINMENT"
+ }
+}
