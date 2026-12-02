@@ -1,0 +1,495 @@
+{
+ "keyword": "crush",
+ "hook": {
+  "screen": "THEY FEEL IT",
+  "text": "What if, for only 24 hours, your crush felt everything?",
+  "shots": [
+   {
+    "bg": "ground",
+    "cam": "push",
+    "focus": [
+     0.5,
+     0.6
+    ],
+    "actors": [
+     {
+      "art": "person",
+      "at": [
+       0.24,
+       0.66
+      ],
+      "size": 0.42,
+      "color": "#ffd21a",
+      "pose": "stand"
+     },
+     {
+      "art": "person",
+      "at": [
+       0.46,
+       0.7
+      ],
+      "size": 0.2,
+      "color": "#3d8bfd",
+      "pose": "stand"
+     },
+     {
+      "art": "person",
+      "at": [
+       0.58,
+       0.71
+      ],
+      "size": 0.19,
+      "color": "#40c977",
+      "pose": "stand",
+      "flip": true
+     },
+     {
+      "art": "person",
+      "at": [
+       0.78,
+       0.66
+      ],
+      "size": 0.34,
+      "color": "#ff6fb1",
+      "pose": "arms_up",
+      "flip": true,
+      "shake": 0.03
+     },
+     {
+      "art": "2764",
+      "at": [
+       0.4,
+       0.42
+      ],
+      "to": [
+       0.76,
+       0.38
+      ],
+      "size": 0.09,
+      "count": 4,
+      "spread": 0.06,
+      "ease": "linear",
+      "glow": "#ff4d6d"
+     },
+     {
+      "art": "2764",
+      "at": [
+       0.78,
+       0.36
+      ],
+      "size": 0.08,
+      "size_to": 0.18,
+      "ease": "out",
+      "glow": "#ff4d6d"
+     }
+    ],
+    "fx": [
+     {
+      "name": "freeze",
+      "t": 0.0,
+      "amount": 0.15
+     }
+    ]
+   }
+  ]
+ },
+ "beats": [
+  {
+   "text": "Hour one. You eat ice cream way too fast. Across town, your crush grabs their head.",
+   "shots": [
+    {
+     "bg": "sky_day",
+     "cam": "pan_r",
+     "pop": "GULP",
+     "actors": [
+      {
+       "art": "person",
+       "at": [
+        0.4,
+        0.68
+       ],
+       "size": 0.4,
+       "color": "#ffd21a",
+       "pose": "stand"
+      },
+      {
+       "art": "1f366",
+       "at": [
+        0.62,
+        0.48
+       ],
+       "to": [
+        0.46,
+        0.5
+       ],
+       "size": 0.2,
+       "size_to": 0.12,
+       "ease": "in"
+      }
+     ]
+    },
+    {
+     "bg": "ice",
+     "cam": "push",
+     "pop": "BRAIN FREEZE",
+     "actors": [
+      {
+       "art": "person",
+       "at": [
+        0.55,
+        0.68
+       ],
+       "size": 0.36,
+       "color": "#ff6fb1",
+       "pose": "arms_up",
+       "shake": 0.05
+      },
+      {
+       "art": "2744",
+       "at": [
+        0.55,
+        0.45
+       ],
+       "size": 0.07,
+       "count": 5,
+       "spread": 0.12,
+       "spin": 120,
+       "glow": "#bfe9ff"
+      }
+     ],
+     "fx": [
+      {
+       "name": "freeze",
+       "t": 0.2,
+       "amount": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Hour six. Someone says their name, and your heart goes wild. So does theirs. In the middle of a test.",
+   "shots": [
+    {
+     "bg": "body",
+     "cam": "push",
+     "counter": {
+      "from": 70,
+      "to": 160,
+      "unit": "BPM"
+     },
+     "actors": [
+      {
+       "art": "body",
+       "at": [
+        0.5,
+        0.55
+       ],
+       "size": 0.75,
+       "organ": [
+        "heart"
+       ],
+       "organ_scale": 1.0,
+       "organ_scale_to": 1.6,
+       "bpm": 160,
+       "size_to": 0.85
+      }
+     ]
+    },
+    {
+     "bg": "city_day",
+     "cam": "pan_l",
+     "pop": "BUSTED",
+     "actors": [
+      {
+       "art": "person",
+       "at": [
+        0.15,
+        0.72
+       ],
+       "size": 0.18,
+       "color": "#3d8bfd",
+       "pose": "stand",
+       "flip": false
+      },
+      {
+       "art": "person",
+       "at": [
+        0.3,
+        0.73
+       ],
+       "size": 0.18,
+       "color": "#40c977",
+       "pose": "stand",
+       "flip": false
+      },
+      {
+       "art": "person",
+       "at": [
+        0.7,
+        0.73
+       ],
+       "size": 0.18,
+       "color": "#e5484d",
+       "pose": "stand",
+       "flip": true
+      },
+      {
+       "art": "person",
+       "at": [
+        0.85,
+        0.72
+       ],
+       "size": 0.18,
+       "color": "#3d8bfd",
+       "pose": "stand",
+       "flip": true
+      },
+      {
+       "art": "person",
+       "at": [
+        0.5,
+        0.66
+       ],
+       "size": 0.32,
+       "color": "#ff6fb1",
+       "pose": "stand",
+       "shake": 0.04
+      },
+      {
+       "art": "2764",
+       "at": [
+        0.5,
+        0.5
+       ],
+       "to": [
+        0.5,
+        0.2
+       ],
+       "size": 0.07,
+       "count": 6,
+       "spread": 0.15,
+       "ease": "out",
+       "glow": "#ff4d6d"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Hour twelve. You watch a sad dog movie. Now they're sobbing on a full bus.",
+   "shots": [
+    {
+     "bg": "city_night",
+     "cam": "push",
+     "pop": "THE DOG...",
+     "actors": [
+      {
+       "art": "person",
+       "at": [
+        0.3,
+        0.68
+       ],
+       "size": 0.4,
+       "color": "#ffd21a",
+       "pose": "stand"
+      },
+      {
+       "art": "1f4fa",
+       "at": [
+        0.72,
+        0.6
+       ],
+       "size": 0.3
+      },
+      {
+       "art": "1f415",
+       "at": [
+        0.72,
+        0.58
+       ],
+       "size": 0.08,
+       "size_to": 0.13,
+       "bob": 0.3
+      },
+      {
+       "art": "1f4a7",
+       "at": [
+        0.3,
+        0.46
+       ],
+       "to": [
+        0.3,
+        0.75
+       ],
+       "size": 0.04,
+       "count": 4,
+       "spread": 0.06,
+       "ease": "in"
+      }
+     ]
+    },
+    {
+     "bg": "sunset",
+     "cam": "pan_r",
+     "pop": "NOT AGAIN",
+     "actors": [
+      {
+       "art": "1f68c",
+       "at": [
+        -0.3,
+        0.6
+       ],
+       "to": [
+        0.5,
+        0.6
+       ],
+       "size": 0.75,
+       "ease": "out",
+       "over": 0.4
+      },
+      {
+       "art": "person",
+       "at": [
+        0.5,
+        0.56
+       ],
+       "size": 0.16,
+       "color": "#ff6fb1",
+       "pose": "stand",
+       "shake": 0.04,
+       "appear": 0.4,
+       "enter": "pop"
+      },
+      {
+       "art": "1f4a7",
+       "at": [
+        0.5,
+        0.5
+       ],
+       "to": [
+        0.5,
+        0.68
+       ],
+       "size": 0.035,
+       "count": 5,
+       "spread": 0.04,
+       "ease": "in",
+       "delay": 0.45
+      },
+      {
+       "art": "1f440",
+       "at": [
+        0.5,
+        0.32
+       ],
+       "size": 0.1,
+       "count": 4,
+       "spread": 0.35,
+       "appear": 0.55,
+       "enter": "pop"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Hour twenty three. Your phone buzzes. It's your crush. Then butterflies hit you, and they're not yours.",
+   "shots": [
+    {
+     "bg": "sky_night",
+     "cam": "tilt_down",
+     "pop": "I FELT THAT",
+     "actors": [
+      {
+       "art": "person",
+       "at": [
+        0.45,
+        0.68
+       ],
+       "size": 0.4,
+       "color": "#ffd21a",
+       "pose": "stand"
+      },
+      {
+       "art": "1f4f1",
+       "at": [
+        0.62,
+        0.5
+       ],
+       "size": 0.08,
+       "size_to": 0.24,
+       "ease": "out",
+       "shake": 0.04,
+       "over": 0.3
+      }
+     ],
+     "fx": [
+      "stars_streak"
+     ]
+    },
+    {
+     "bg": "ground",
+     "cam": "pull",
+     "pop": "BOTH WAYS",
+     "actors": [
+      {
+       "art": "person",
+       "at": [
+        0.35,
+        0.66
+       ],
+       "size": 0.42,
+       "color": "#ffd21a",
+       "pose": "arms_up"
+      },
+      {
+       "art": "person",
+       "at": [
+        0.8,
+        0.68
+       ],
+       "size": 0.3,
+       "color": "#ff6fb1",
+       "pose": "stand",
+       "flip": true
+      },
+      {
+       "art": "1f98b",
+       "at": [
+        0.8,
+        0.45
+       ],
+       "to": [
+        0.35,
+        0.45
+       ],
+       "size": 0.09,
+       "count": 7,
+       "spread": 0.2,
+       "ease": "out",
+       "over": 0.6
+      }
+     ],
+     "fx": []
+    }
+   ]
+  }
+ ],
+ "ask": "Would you want this? YES or NO",
+ "youtube": {
+  "title": "What If You Shared Every Feeling With Your Crush? #shorts",
+  "description": "Would you want this? YES or NO\nWhat if, for only 24 hours, your crush felt everything you feel? Brain freeze, a racing heart, a sad dog movie... and then it works both ways. New What If every day.\n#whatif #whatifyou #crush #superpower #shorts",
+  "tags": [
+   "what if",
+   "what if you",
+   "crush",
+   "what if your crush felt everything",
+   "crush feels everything",
+   "superpower",
+   "24 hours",
+   "shorts"
+  ],
+  "category": "ENTERTAINMENT"
+ }
+}
