@@ -1,0 +1,631 @@
+{
+ "keyword": "school",
+ "hook": {
+  "screen": "YOU'RE THE BOSS",
+  "text": "What if, for only 24 hours, you ran your school?",
+  "shots": [
+   {
+    "bg": "sunset",
+    "cam": "push",
+    "focus": [
+     0.5,
+     0.6
+    ],
+    "actors": [
+     {
+      "art": "1f3eb",
+      "at": [
+       0.5,
+       0.36
+      ],
+      "size": 0.5,
+      "size_to": 0.56,
+      "ease": "out"
+     },
+     {
+      "art": "person",
+      "at": [
+       0.2,
+       0.72
+      ],
+      "size": 0.24,
+      "color": "#8e5bd9",
+      "pose": "stand",
+      "shake": 0.04
+     },
+     {
+      "art": "person",
+      "at": [
+       0.8,
+       0.72
+      ],
+      "size": 0.24,
+      "color": "#8e5bd9",
+      "pose": "stand",
+      "flip": true,
+      "shake": 0.04
+     },
+     {
+      "art": "person",
+      "at": [
+       0.5,
+       0.68
+      ],
+      "size": 0.42,
+      "color": "#ffd21a",
+      "pose": "arms_up"
+     },
+     {
+      "art": "1f451",
+      "at": [
+       0.5,
+       0.44
+      ],
+      "to": [
+       0.5,
+       0.53
+      ],
+      "size": 0.11,
+      "ease": "out",
+      "glow": "#ffd21a"
+     },
+     {
+      "art": "1f4dd",
+      "at": [
+       0.45,
+       0.55
+      ],
+      "to": [
+       0.2,
+       0.6
+      ],
+      "size": 0.09,
+      "count": 3,
+      "spread": 0.06,
+      "spin": 200,
+      "ease": "out"
+     },
+     {
+      "art": "1f4dd",
+      "at": [
+       0.55,
+       0.55
+      ],
+      "to": [
+       0.8,
+       0.6
+      ],
+      "size": 0.09,
+      "count": 3,
+      "spread": 0.06,
+      "spin": -200,
+      "ease": "out"
+     }
+    ],
+    "fx": [
+     {
+      "name": "freeze",
+      "t": 0.0,
+      "amount": 0.12
+     }
+    ]
+   }
+  ]
+ },
+ "beats": [
+  {
+   "text": "Rule one. Kids get zero homework. Teachers get all of it, due tomorrow.",
+   "shots": [
+    {
+     "bg": "ground",
+     "cam": "pan_r",
+     "pop": "KIDS WIN",
+     "actors": [
+      {
+       "art": "person",
+       "at": [
+        0.26,
+        0.68
+       ],
+       "size": 0.36,
+       "color": "#ffd21a",
+       "pose": "arms_up"
+      },
+      {
+       "art": "person",
+       "at": [
+        0.78,
+        0.7
+       ],
+       "size": 0.28,
+       "color": "#8e5bd9",
+       "pose": "stand",
+       "flip": true,
+       "shake": 0.03
+      },
+      {
+       "art": "1f4dd",
+       "at": [
+        0.3,
+        0.5
+       ],
+       "to": [
+        0.75,
+        0.58
+       ],
+       "size": 0.1,
+       "count": 5,
+       "spread": 0.08,
+       "spin": 220,
+       "ease": "out"
+      }
+     ]
+    },
+    {
+     "bg": "city_day",
+     "cam": "tilt_up",
+     "counter": {
+      "from": 0,
+      "to": 300,
+      "unit": "pages"
+     },
+     "actors": [
+      {
+       "art": "1f4da",
+       "at": [
+        0.62,
+        0.66
+       ],
+       "size": 0.14,
+       "size_to": 0.42,
+       "ease": "out"
+      },
+      {
+       "art": "person",
+       "at": [
+        0.3,
+        0.7
+       ],
+       "size": 0.3,
+       "color": "#8e5bd9",
+       "pose": "arms_up",
+       "shake": 0.05
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Rule two. Free pizza for lunch, every single day. And recess? It never ends.",
+   "shots": [
+    {
+     "bg": "sky_day",
+     "cam": "pan_l",
+     "pop": "EVERY DAY",
+     "actors": [
+      {
+       "art": "person",
+       "at": [
+        0.14,
+        0.72
+       ],
+       "size": 0.17,
+       "color": "#3d8bfd",
+       "pose": "arms_up"
+      },
+      {
+       "art": "person",
+       "at": [
+        0.32,
+        0.73
+       ],
+       "size": 0.16,
+       "color": "#e5484d",
+       "pose": "arms_up",
+       "flip": true
+      },
+      {
+       "art": "person",
+       "at": [
+        0.7,
+        0.73
+       ],
+       "size": 0.16,
+       "color": "#40c977",
+       "pose": "arms_up"
+      },
+      {
+       "art": "person",
+       "at": [
+        0.87,
+        0.72
+       ],
+       "size": 0.17,
+       "color": "#ff6fb1",
+       "pose": "arms_up",
+       "flip": true
+      },
+      {
+       "art": "person",
+       "at": [
+        0.5,
+        0.66
+       ],
+       "size": 0.34,
+       "color": "#ffd21a",
+       "pose": "arms_up"
+      },
+      {
+       "art": "1f355",
+       "at": [
+        0.5,
+        -0.1
+       ],
+       "to": [
+        0.5,
+        0.5
+       ],
+       "size": 0.13,
+       "count": 7,
+       "spread": 0.4,
+       "spin": 140,
+       "ease": "in"
+      }
+     ]
+    },
+    {
+     "bg": "sky_night",
+     "cam": "pull",
+     "pop": "STILL PLAYING",
+     "actors": [
+      {
+       "art": "person",
+       "at": [
+        -0.05,
+        0.72
+       ],
+       "size": 0.17,
+       "color": "#40c977",
+       "pose": "run",
+       "to": [
+        0.7,
+        0.72
+       ],
+       "ease": "linear"
+      },
+      {
+       "art": "person",
+       "at": [
+        -0.25,
+        0.73
+       ],
+       "size": 0.16,
+       "color": "#3d8bfd",
+       "pose": "run",
+       "to": [
+        0.5,
+        0.73
+       ],
+       "ease": "linear"
+      },
+      {
+       "art": "person",
+       "at": [
+        0.15,
+        0.66
+       ],
+       "size": 0.3,
+       "color": "#ffd21a",
+       "pose": "run",
+       "to": [
+        0.85,
+        0.66
+       ],
+       "ease": "linear"
+      },
+      {
+       "art": "23f0",
+       "at": [
+        0.78,
+        0.26
+       ],
+       "size": 0.16,
+       "spin": 90
+      }
+     ],
+     "fx": [
+      "speedlines"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "By tonight, every kid in town lines up at your gate. Even teachers want to be students.",
+   "shots": [
+    {
+     "bg": "city_night",
+     "cam": "pan_r",
+     "pop": "SIGN ME UP",
+     "actors": [
+      {
+       "art": "1f3eb",
+       "at": [
+        0.8,
+        0.5
+       ],
+       "size": 0.36
+      },
+      {
+       "art": "person",
+       "at": [
+        -0.05,
+        0.72
+       ],
+       "size": 0.15,
+       "color": "#e5484d",
+       "pose": "run",
+       "to": [
+        0.52,
+        0.72
+       ],
+       "ease": "out"
+      },
+      {
+       "art": "person",
+       "at": [
+        -0.2,
+        0.72
+       ],
+       "size": 0.15,
+       "color": "#3d8bfd",
+       "pose": "run",
+       "to": [
+        0.4,
+        0.72
+       ],
+       "ease": "out"
+      },
+      {
+       "art": "person",
+       "at": [
+        -0.35,
+        0.72
+       ],
+       "size": 0.15,
+       "color": "#40c977",
+       "pose": "run",
+       "to": [
+        0.28,
+        0.72
+       ],
+       "ease": "out"
+      },
+      {
+       "art": "person",
+       "at": [
+        -0.5,
+        0.72
+       ],
+       "size": 0.15,
+       "color": "#ff6fb1",
+       "pose": "run",
+       "to": [
+        0.16,
+        0.72
+       ],
+       "ease": "out"
+      },
+      {
+       "art": "person",
+       "at": [
+        0.74,
+        0.68
+       ],
+       "size": 0.3,
+       "color": "#ffd21a",
+       "pose": "arms_up",
+       "flip": true
+      }
+     ]
+    },
+    {
+     "bg": "ground",
+     "cam": "push",
+     "pop": "HANDS UP",
+     "actors": [
+      {
+       "art": "person",
+       "at": [
+        0.5,
+        0.6
+       ],
+       "size": 0.3,
+       "color": "#ffd21a",
+       "pose": "stand"
+      },
+      {
+       "art": "1f451",
+       "at": [
+        0.5,
+        0.43
+       ],
+       "size": 0.08,
+       "bob": 0.3
+      },
+      {
+       "art": "person",
+       "at": [
+        0.15,
+        0.75
+       ],
+       "size": 0.17,
+       "color": "#8e5bd9",
+       "pose": "arms_up",
+       "shake": 0.02
+      },
+      {
+       "art": "person",
+       "at": [
+        0.38,
+        0.76
+       ],
+       "size": 0.17,
+       "color": "#8e5bd9",
+       "pose": "arms_up",
+       "shake": 0.02
+      },
+      {
+       "art": "person",
+       "at": [
+        0.62,
+        0.76
+       ],
+       "size": 0.17,
+       "color": "#8e5bd9",
+       "pose": "arms_up",
+       "shake": 0.02
+      },
+      {
+       "art": "person",
+       "at": [
+        0.85,
+        0.75
+       ],
+       "size": 0.17,
+       "color": "#8e5bd9",
+       "pose": "arms_up",
+       "shake": 0.02
+      },
+      {
+       "art": "1f4dd",
+       "at": [
+        0.5,
+        0.52
+       ],
+       "to": [
+        0.5,
+        0.62
+       ],
+       "size": 0.08,
+       "appear": 0.4,
+       "enter": "pop"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Then midnight hits. You're back in your seat. Your teacher drops three hundred pages on your desk and whispers,",
+   "shots": [
+    {
+     "bg": "storm",
+     "cam": "static",
+     "pop": "TIME'S UP",
+     "actors": [
+      {
+       "art": "23f0",
+       "at": [
+        0.5,
+        0.3
+       ],
+       "size": 0.3,
+       "size_to": 0.4,
+       "shake": 0.06,
+       "ease": "in"
+      },
+      {
+       "art": "1f451",
+       "at": [
+        0.5,
+        0.5
+       ],
+       "to": [
+        0.9,
+        1.1
+       ],
+       "size": 0.1,
+       "spin": 300,
+       "ease": "in"
+      },
+      {
+       "art": "person",
+       "at": [
+        0.5,
+        0.7
+       ],
+       "size": 0.4,
+       "size_to": 0.28,
+       "color": "#ffd21a",
+       "pose": "stand"
+      }
+     ],
+     "fx": [
+      "lightning",
+      "rain"
+     ]
+    },
+    {
+     "bg": "sunset",
+     "cam": "tilt_down",
+     "pop": "PAYBACK",
+     "actors": [
+      {
+       "art": "person",
+       "at": [
+        0.75,
+        0.68
+       ],
+       "size": 0.32,
+       "color": "#8e5bd9",
+       "pose": "arms_up",
+       "flip": true
+      },
+      {
+       "art": "person",
+       "at": [
+        0.3,
+        0.7
+       ],
+       "size": 0.28,
+       "color": "#ffd21a",
+       "pose": "stand",
+       "shake": 0.04
+      },
+      {
+       "art": "1f4c4",
+       "at": [
+        0.7,
+        0.45
+       ],
+       "to": [
+        0.32,
+        0.6
+       ],
+       "size": 0.1,
+       "count": 8,
+       "spread": 0.1,
+       "spin": 200,
+       "ease": "out"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "ask": "Would you take the job? YES or NO",
+ "youtube": {
+  "title": "What If You Ran Your School for 24 Hours? #shorts",
+  "description": "Would you take the job? YES or NO\nWhat if, for only 24 hours, you ran your school? Teachers get the homework, pizza every day, recess never ends... until midnight. New What If every day.\n#whatif #whatifyou #school #teacher #shorts",
+  "tags": [
+   "what if",
+   "what if you",
+   "school",
+   "what if you ran your school",
+   "teacher homework",
+   "24 hours",
+   "funny what if",
+   "shorts"
+  ],
+  "category": "ENTERTAINMENT"
+ }
+}

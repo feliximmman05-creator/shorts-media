@@ -27,3 +27,4 @@ The daily run adds new ones here when it finds channels with fast-growing Shorts
 - 2026-12-01 check: no new channel added; vidIQ list was again one-off channels (Kyreblx Gojo 1.12M, Suppose Sid straight line 83K, Velqor breathe underwater 38K); Prof. Gizzard seen 11-30 and 12-01 (428,921) but it is a science/biology "build a human" format, outside our lane.
 - @Nubz (Nubz, 66.9K subs): 'What if your CRUSH can feel EVRYTHING you do!' 6.1M views in 5 days, 1.3K comments (vidIQ 2026-12-02). Relationship What If You powers.
 - NotReighar (88.5K subs) | 'What Would You Do If You Were Invisible?' 522,615 in ~2 days, 306 comments (vidIQ 2026-12-03); "what would you do" power questions | added 2026-12-03
+- TinyBits (992K subs) | 'What If Students Could Give Teachers Homework Too?' 2,090,285 in 3 days, 3,628 comments (vidIQ 2026-12-04); school role-reversal What If, huge comment rate | added 2026-12-04
