@@ -1,0 +1,614 @@
+{
+ "keyword": "laugh",
+ "hook": {
+  "screen": "EVERYONE'S STARING",
+  "text": "What if, for only 24 hours, you couldn't stop laughing?",
+  "shots": [
+   {
+    "bg": "sky_day",
+    "cam": "push",
+    "focus": [
+     0.5,
+     0.62
+    ],
+    "actors": [
+     {
+      "art": "person",
+      "at": [
+       0.14,
+       0.57
+      ],
+      "size": 0.2,
+      "color": "#3d8bfd",
+      "pose": "stand",
+      "flip": true
+     },
+     {
+      "art": "person",
+      "at": [
+       0.3,
+       0.58
+      ],
+      "size": 0.19,
+      "color": "#e5484d",
+      "pose": "stand",
+      "flip": true
+     },
+     {
+      "art": "person",
+      "at": [
+       0.72,
+       0.58
+      ],
+      "size": 0.19,
+      "color": "#40c977",
+      "pose": "stand"
+     },
+     {
+      "art": "person",
+      "at": [
+       0.88,
+       0.57
+      ],
+      "size": 0.2,
+      "color": "#8e5bd9",
+      "pose": "stand"
+     },
+     {
+      "art": "1f928",
+      "at": [
+       0.14,
+       0.35
+      ],
+      "size": 0.09,
+      "bob": 0.3
+     },
+     {
+      "art": "1f928",
+      "at": [
+       0.88,
+       0.35
+      ],
+      "size": 0.09,
+      "bob": 0.3
+     },
+     {
+      "art": "person",
+      "at": [
+       0.5,
+       0.51
+      ],
+      "size": 0.42,
+      "color": "#ffd21a",
+      "pose": "arms_up",
+      "shake": 0.06
+     },
+     {
+      "art": "1f923",
+      "at": [
+       0.62,
+       0.36
+      ],
+      "size": 0.12,
+      "bob": 0.4
+     },
+     {
+      "art": "1f602",
+      "at": [
+       0.5,
+       0.33
+      ],
+      "size": 0.13,
+      "to": [
+       0.5,
+       0.1
+      ],
+      "count": 5,
+      "spread": 0.35,
+      "spin": 120,
+      "ease": "out"
+     }
+    ],
+    "fx": [
+     {
+      "name": "freeze",
+      "t": 0.0,
+      "amount": 0.12
+     }
+    ]
+   }
+  ]
+ },
+ "beats": [
+  {
+   "text": "Hour one. The quietest test of the year. You snort so loud your teacher drops her coffee.",
+   "shots": [
+    {
+     "bg": "sunset",
+     "cam": "pan_r",
+     "pop": "DEAD SILENT",
+     "actors": [
+      {
+       "art": "1f4dd",
+       "at": [
+        0.5,
+        0.45
+       ],
+       "size": 0.07,
+       "count": 6,
+       "spread": 0.35
+      },
+      {
+       "art": "person",
+       "at": [
+        0.2,
+        0.61
+       ],
+       "size": 0.17,
+       "color": "#3d8bfd",
+       "pose": "stand"
+      },
+      {
+       "art": "person",
+       "at": [
+        0.4,
+        0.62
+       ],
+       "size": 0.17,
+       "color": "#e5484d",
+       "pose": "stand"
+      },
+      {
+       "art": "person",
+       "at": [
+        0.8,
+        0.61
+       ],
+       "size": 0.17,
+       "color": "#40c977",
+       "pose": "stand"
+      },
+      {
+       "art": "person",
+       "at": [
+        0.6,
+        0.53
+       ],
+       "size": 0.32,
+       "color": "#ffd21a",
+       "pose": "arms_up",
+       "shake": 0.07
+      },
+      {
+       "art": "1f923",
+       "at": [
+        0.6,
+        0.31
+       ],
+       "size": 0.1,
+       "to": [
+        0.75,
+        0.2
+       ],
+       "count": 3,
+       "spread": 0.1,
+       "spin": 90,
+       "ease": "out"
+      }
+     ]
+    },
+    {
+     "bg": "ice",
+     "cam": "tilt_down",
+     "pop": "OOPS",
+     "actors": [
+      {
+       "art": "person",
+       "at": [
+        0.65,
+        0.51
+       ],
+       "size": 0.36,
+       "color": "#8e5bd9",
+       "pose": "arms_up",
+       "flip": true,
+       "shake": 0.05
+      },
+      {
+       "art": "2615",
+       "at": [
+        0.62,
+        0.25
+       ],
+       "size": 0.14,
+       "to": [
+        0.35,
+        0.68
+       ],
+       "spin": 360,
+       "ease": "in"
+      },
+      {
+       "art": "person",
+       "at": [
+        0.2,
+        0.57
+       ],
+       "size": 0.25,
+       "color": "#ffd21a",
+       "pose": "stand",
+       "shake": 0.06
+      }
+     ],
+     "fx": [
+      {
+       "name": "freeze",
+       "t": 0.2,
+       "amount": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Then it spreads. Scientists found we laugh thirty times more around other people. Your whole bus is crying.",
+   "shots": [
+    {
+     "bg": "city_day",
+     "cam": "pan_l",
+     "pop": "IT SPREADS",
+     "actors": [
+      {
+       "art": "1f68c",
+       "at": [
+        1.2,
+        0.51
+       ],
+       "size": 0.42,
+       "to": [
+        0.45,
+        0.51
+       ],
+       "ease": "out"
+      },
+      {
+       "art": "1f602",
+       "at": [
+        0.5,
+        0.43
+       ],
+       "size": 0.1,
+       "to": [
+        0.5,
+        0.15
+       ],
+       "count": 8,
+       "spread": 0.4,
+       "spin": 150,
+       "ease": "out",
+       "delay": 0.3
+      }
+     ]
+    },
+    {
+     "bg": "ground",
+     "cam": "push",
+     "counter": {
+      "from": 0,
+      "to": 30,
+      "unit": "x more laughs"
+     },
+     "actors": [
+      {
+       "art": "person",
+       "at": [
+        0.12,
+        0.59
+       ],
+       "size": 0.18,
+       "color": "#3d8bfd",
+       "pose": "arms_up",
+       "shake": 0.05
+      },
+      {
+       "art": "person",
+       "at": [
+        0.3,
+        0.6
+       ],
+       "size": 0.17,
+       "color": "#e5484d",
+       "pose": "arms_up",
+       "flip": true,
+       "shake": 0.05
+      },
+      {
+       "art": "person",
+       "at": [
+        0.7,
+        0.6
+       ],
+       "size": 0.17,
+       "color": "#40c977",
+       "pose": "arms_up",
+       "shake": 0.05
+      },
+      {
+       "art": "person",
+       "at": [
+        0.88,
+        0.59
+       ],
+       "size": 0.18,
+       "color": "#ff6fb1",
+       "pose": "arms_up",
+       "flip": true,
+       "shake": 0.05
+      },
+      {
+       "art": "person",
+       "at": [
+        0.5,
+        0.53
+       ],
+       "size": 0.3,
+       "color": "#ffd21a",
+       "pose": "arms_up",
+       "shake": 0.06
+      },
+      {
+       "art": "1f62d",
+       "at": [
+        0.5,
+        0.38
+       ],
+       "size": 0.09,
+       "to": [
+        0.5,
+        0.2
+       ],
+       "count": 6,
+       "spread": 0.45,
+       "ease": "out"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Hour fifteen. The whole city is laughing. Cars stop. The news lady can't read the news.",
+   "shots": [
+    {
+     "bg": "city_night",
+     "cam": "pull",
+     "pop": "WHOLE CITY",
+     "actors": [
+      {
+       "art": "1f697",
+       "at": [
+        0.1,
+        0.6
+       ],
+       "size": 0.16,
+       "to": [
+        0.35,
+        0.6
+       ],
+       "ease": "out"
+      },
+      {
+       "art": "1f695",
+       "at": [
+        0.9,
+        0.6
+       ],
+       "size": 0.16,
+       "to": [
+        0.65,
+        0.6
+       ],
+       "ease": "out",
+       "flip": true
+      },
+      {
+       "art": "person",
+       "at": [
+        0.5,
+        0.47
+       ],
+       "size": 0.28,
+       "color": "#ffd21a",
+       "pose": "arms_up",
+       "shake": 0.05
+      },
+      {
+       "art": "1f602",
+       "at": [
+        0.5,
+        0.63
+       ],
+       "size": 0.08,
+       "to": [
+        0.5,
+        0.1
+       ],
+       "count": 14,
+       "spread": 0.9,
+       "spin": 100,
+       "ease": "linear"
+      }
+     ]
+    },
+    {
+     "bg": "storm",
+     "cam": "static",
+     "pop": "BREAKING NEWS",
+     "actors": [
+      {
+       "art": "1f4fa",
+       "at": [
+        0.5,
+        0.3
+       ],
+       "size": 0.5,
+       "size_to": 0.56,
+       "shake": 0.03
+      },
+      {
+       "art": "person",
+       "at": [
+        0.5,
+        0.58
+       ],
+       "size": 0.3,
+       "color": "#e5484d",
+       "pose": "fall",
+       "shake": 0.08
+      },
+      {
+       "art": "1f923",
+       "at": [
+        0.5,
+        0.3
+       ],
+       "size": 0.12,
+       "to": [
+        0.5,
+        0.12
+       ],
+       "count": 3,
+       "spread": 0.2,
+       "spin": 200,
+       "ease": "out"
+      }
+     ],
+     "fx": [
+      "lightning"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Hour twenty three. You finally stop. Silence. Then your best friend snorts, and it starts all over.",
+   "shots": [
+    {
+     "bg": "sky_night",
+     "cam": "tilt_up",
+     "pop": "PHEW",
+     "actors": [
+      {
+       "art": "23f0",
+       "at": [
+        0.5,
+        0.25
+       ],
+       "size": 0.2,
+       "spin": 60
+      },
+      {
+       "art": "person",
+       "at": [
+        0.5,
+        0.53
+       ],
+       "size": 0.34,
+       "color": "#ffd21a",
+       "pose": "stand"
+      },
+      {
+       "art": "person",
+       "at": [
+        0.2,
+        0.59
+       ],
+       "size": 0.18,
+       "color": "#3d8bfd",
+       "pose": "stand"
+      },
+      {
+       "art": "person",
+       "at": [
+        0.8,
+        0.59
+       ],
+       "size": 0.18,
+       "color": "#e5484d",
+       "pose": "stand",
+       "flip": true
+      }
+     ],
+     "fx": [
+      {
+       "name": "dark",
+       "t": 0.0,
+       "amount": 0.3
+      }
+     ]
+    },
+    {
+     "bg": "sunset",
+     "cam": "push",
+     "pop": "UH OH",
+     "w": 1.1,
+     "actors": [
+      {
+       "art": "person",
+       "at": [
+        0.3,
+        0.53
+       ],
+       "size": 0.32,
+       "color": "#ffd21a",
+       "pose": "stand",
+       "flip": true
+      },
+      {
+       "art": "person",
+       "at": [
+        0.68,
+        0.53
+       ],
+       "size": 0.3,
+       "color": "#40c977",
+       "pose": "arms_up",
+       "shake": 0.08
+      },
+      {
+       "art": "1f602",
+       "at": [
+        0.68,
+        0.33
+       ],
+       "size": 0.11,
+       "to": [
+        0.68,
+        0.15
+       ],
+       "count": 4,
+       "spread": 0.25,
+       "spin": 140,
+       "ease": "out",
+       "delay": 0.4
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "ask": "Laughing or crying for 24 hours? Pick one",
+ "youtube": {
+  "title": "What If You Couldn't Stop Laughing for 24 Hours? #shorts",
+  "description": "Laughing or crying for 24 hours? Pick one\nWhat if, for only 24 hours, you couldn't stop laughing? A silent test, a whole bus, then the whole city... New What If every day.\n#whatif #whatifyou #laugh #funny #shorts",
+  "tags": [
+   "what if",
+   "what if you",
+   "laugh",
+   "what if you couldn't stop laughing",
+   "can't stop laughing",
+   "24 hours",
+   "funny what if",
+   "shorts"
+  ],
+  "category": "ENTERTAINMENT"
+ }
+}
