@@ -1,0 +1,581 @@
+{
+ "keyword": "swap bodies",
+ "hook": {
+  "screen": "ONE TOUCH",
+  "text": "What if, for only 24 hours, you could swap bodies?",
+  "shots": [
+   {
+    "bg": "city_day",
+    "cam": "push",
+    "focus": [
+     0.5,
+     0.58
+    ],
+    "actors": [
+     {
+      "art": "person",
+      "at": [
+       0.12,
+       0.6
+      ],
+      "size": 0.17,
+      "color": "#3d8bfd",
+      "pose": "stand"
+     },
+     {
+      "art": "person",
+      "at": [
+       0.9,
+       0.6
+      ],
+      "size": 0.17,
+      "color": "#e5484d",
+      "pose": "stand",
+      "flip": true
+     },
+     {
+      "art": "1f62e",
+      "at": [
+       0.12,
+       0.43
+      ],
+      "size": 0.08,
+      "bob": 0.4
+     },
+     {
+      "art": "1f62e",
+      "at": [
+       0.9,
+       0.43
+      ],
+      "size": 0.08,
+      "bob": 0.4
+     },
+     {
+      "art": "person",
+      "at": [
+       0.36,
+       0.53
+      ],
+      "size": 0.4,
+      "color": "#ffd21a",
+      "pose": "run",
+      "to": [
+       0.42,
+       0.53
+      ],
+      "over": 0.5,
+      "vanish": 0.55
+     },
+     {
+      "art": "person",
+      "at": [
+       0.66,
+       0.53
+      ],
+      "size": 0.4,
+      "color": "#40c977",
+      "pose": "arms_up",
+      "shake": 0.04,
+      "vanish": 0.55
+     },
+     {
+      "art": "person",
+      "at": [
+       0.42,
+       0.53
+      ],
+      "size": 0.4,
+      "color": "#40c977",
+      "pose": "fall",
+      "appear": 0.55,
+      "shake": 0.05
+     },
+     {
+      "art": "person",
+      "at": [
+       0.66,
+       0.53
+      ],
+      "size": 0.4,
+      "color": "#ffd21a",
+      "pose": "arms_up",
+      "appear": 0.55
+     },
+     {
+      "art": "1f504",
+      "at": [
+       0.54,
+       0.3
+      ],
+      "size": 0.16,
+      "spin": 300
+     },
+     {
+      "art": "2728",
+      "at": [
+       0.54,
+       0.45
+      ],
+      "size": 0.08,
+      "count": 5,
+      "spread": 0.25,
+      "spin": 160,
+      "to": [
+       0.54,
+       0.35
+      ]
+     }
+    ],
+    "fx": [
+     {
+      "name": "freeze",
+      "t": 0.0,
+      "amount": 0.1
+     },
+     {
+      "name": "flash",
+      "t": 0.55,
+      "amount": 0.2
+     }
+    ]
+   }
+  ]
+ },
+ "beats": [
+  {
+   "text": "Touch one. Your teacher. Now she's taking your test, and you're grading it.",
+   "shots": [
+    {
+     "bg": "sunset",
+     "cam": "pan_r",
+     "pop": "TEACHER MODE",
+     "actors": [
+      {
+       "art": "person",
+       "at": [
+        0.3,
+        0.5
+       ],
+       "size": 0.42,
+       "color": "#ffd21a",
+       "pose": "arms_up"
+      },
+      {
+       "art": "person",
+       "at": [
+        0.72,
+        0.6
+       ],
+       "size": 0.22,
+       "color": "#40c977",
+       "pose": "stand",
+       "shake": 0.06,
+       "flip": true
+      },
+      {
+       "art": "1f630",
+       "at": [
+        0.72,
+        0.44
+       ],
+       "size": 0.08,
+       "bob": 0.5
+      },
+      {
+       "art": "1f4dd",
+       "at": [
+        0.3,
+        0.25
+       ],
+       "size": 0.08,
+       "count": 5,
+       "spread": 0.3,
+       "to": [
+        0.65,
+        0.62
+       ],
+       "spin": 120,
+       "ease": "out"
+      }
+     ]
+    },
+    {
+     "bg": "sky_day",
+     "cam": "push",
+     "actors": [
+      {
+       "art": "1f4c4",
+       "at": [
+        0.6,
+        0.38
+       ],
+       "size": 0.32,
+       "rot": -8
+      },
+      {
+       "art": "1f4af",
+       "at": [
+        0.62,
+        0.36
+       ],
+       "size": 0.05,
+       "size_to": 0.2,
+       "delay": 0.25,
+       "over": 0.3,
+       "ease": "out",
+       "appear": 0.25
+      },
+      {
+       "art": "person",
+       "at": [
+        0.25,
+        0.55
+       ],
+       "size": 0.36,
+       "color": "#ffd21a",
+       "pose": "arms_up",
+       "bob": 0.3
+      },
+      {
+       "art": "270f",
+       "at": [
+        0.4,
+        0.45
+       ],
+       "size": 0.1,
+       "to": [
+        0.6,
+        0.35
+       ],
+       "spin": 40,
+       "ease": "inout"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Touch two. A dog. Your nose is ten thousand times stronger. You smell pizza three streets away.",
+   "shots": [
+    {
+     "bg": "ground",
+     "cam": "pan_l",
+     "counter": {
+      "from": 0,
+      "to": 10000,
+      "unit": "x nose"
+     },
+     "actors": [
+      {
+       "art": "1f415",
+       "at": [
+        0.15,
+        0.58
+       ],
+       "size": 0.36,
+       "to": [
+        0.6,
+        0.58
+       ],
+       "glow": "#ffd21a",
+       "ease": "out"
+      },
+      {
+       "art": "person",
+       "at": [
+        0.85,
+        0.57
+       ],
+       "size": 0.22,
+       "color": "#3d8bfd",
+       "pose": "stand",
+       "flip": true
+      },
+      {
+       "art": "1f633",
+       "at": [
+        0.85,
+        0.42
+       ],
+       "size": 0.08,
+       "bob": 0.4
+      }
+     ]
+    },
+    {
+     "bg": "sky_night",
+     "cam": "tilt_down",
+     "pop": "SNIFF SNIFF",
+     "actors": [
+      {
+       "art": "1f355",
+       "at": [
+        0.85,
+        0.15
+       ],
+       "size": 0.1,
+       "count": 6,
+       "spread": 0.3,
+       "to": [
+        0.35,
+        0.5
+       ],
+       "spin": 90,
+       "ease": "in"
+      },
+      {
+       "art": "1f415",
+       "at": [
+        0.3,
+        0.6
+       ],
+       "size": 0.4,
+       "glow": "#ffd21a",
+       "bob": 0.5,
+       "flip": true
+      }
+     ],
+     "fx": [
+      "stars_streak"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Touch three. A pop star. Fifty thousand fans scream your name. You don't know a single song.",
+   "shots": [
+    {
+     "bg": "city_night",
+     "cam": "pull",
+     "counter": {
+      "from": 0,
+      "to": 50000,
+      "unit": "fans"
+     },
+     "actors": [
+      {
+       "art": "person",
+       "at": [
+        0.5,
+        0.45
+       ],
+       "size": 0.4,
+       "color": "#ffd21a",
+       "pose": "arms_up"
+      },
+      {
+       "art": "1f3a4",
+       "at": [
+        0.6,
+        0.36
+       ],
+       "size": 0.08,
+       "bob": 0.3
+      },
+      {
+       "art": "person",
+       "at": [
+        0.5,
+        0.64
+       ],
+       "size": 0.11,
+       "color": "#e5484d",
+       "pose": "arms_up",
+       "count": 9,
+       "spread": 0.9,
+       "bob": 0.6
+      },
+      {
+       "art": "1f4f8",
+       "at": [
+        0.5,
+        0.62
+       ],
+       "size": 0.06,
+       "count": 6,
+       "spread": 0.85,
+       "appear": 0.2,
+       "spin": 30
+      }
+     ],
+     "fx": [
+      "aurora"
+     ]
+    },
+    {
+     "bg": "storm",
+     "cam": "static",
+     "pop": "UMM...",
+     "actors": [
+      {
+       "art": "person",
+       "at": [
+        0.5,
+        0.53
+       ],
+       "size": 0.42,
+       "color": "#ffd21a",
+       "pose": "stand",
+       "shake": 0.08
+      },
+      {
+       "art": "1f630",
+       "at": [
+        0.5,
+        0.3
+       ],
+       "size": 0.1,
+       "bob": 0.5
+      },
+      {
+       "art": "1f3b5",
+       "at": [
+        0.5,
+        0.1
+       ],
+       "size": 0.12,
+       "count": 5,
+       "spread": 0.7,
+       "to": [
+        0.5,
+        0.9
+       ],
+       "spin": 140,
+       "ease": "in",
+       "glow": "#ffffff"
+      }
+     ],
+     "fx": [
+      "lightning"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Hour twenty three. You find your old body. It's doing your homework. And it's thinking,",
+   "shots": [
+    {
+     "bg": "sunset",
+     "cam": "tilt_up",
+     "pop": "WAIT...",
+     "actors": [
+      {
+       "art": "23f0",
+       "at": [
+        0.42,
+        0.36
+       ],
+       "size": 0.16,
+       "spin": 120
+      },
+      {
+       "art": "person",
+       "at": [
+        0.12,
+        0.55
+       ],
+       "size": 0.36,
+       "color": "#ffd21a",
+       "pose": "run",
+       "to": [
+        0.3,
+        0.55
+       ],
+       "ease": "out"
+      },
+      {
+       "art": "person",
+       "at": [
+        0.7,
+        0.57
+       ],
+       "size": 0.32,
+       "color": "#40c977",
+       "pose": "stand",
+       "flip": true
+      },
+      {
+       "art": "1f4da",
+       "at": [
+        0.7,
+        0.42
+       ],
+       "size": 0.1,
+       "bob": 0.3
+      }
+     ]
+    },
+    {
+     "bg": "sky_day",
+     "cam": "push",
+     "focus": [
+      0.6,
+      0.45
+     ],
+     "w": 1.1,
+     "actors": [
+      {
+       "art": "person",
+       "at": [
+        0.3,
+        0.55
+       ],
+       "size": 0.3,
+       "color": "#ffd21a",
+       "pose": "stand"
+      },
+      {
+       "art": "person",
+       "at": [
+        0.65,
+        0.55
+       ],
+       "size": 0.36,
+       "color": "#40c977",
+       "pose": "stand",
+       "flip": true
+      },
+      {
+       "art": "1f4ad",
+       "at": [
+        0.72,
+        0.3
+       ],
+       "size": 0.06,
+       "size_to": 0.24,
+       "over": 0.35,
+       "ease": "out"
+      },
+      {
+       "art": "1f504",
+       "at": [
+        0.73,
+        0.28
+       ],
+       "size": 0.09,
+       "appear": 0.4,
+       "spin": 300
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "ask": "Would you take this power? YES or NO",
+ "youtube": {
+  "title": "What If You Could Swap Bodies for 24 Hours? #shorts",
+  "description": "Would you take this power? YES or NO\nWhat if, for only 24 hours, every touch made you swap bodies? Your teacher, a dog, then a pop star... New What If every day.\n#whatif #whatifyou #swapbodies #bodyswap #shorts",
+  "tags": [
+   "what if",
+   "what if you",
+   "swap bodies",
+   "body swap",
+   "what if you could swap bodies",
+   "24 hours",
+   "funny what if",
+   "shorts"
+  ],
+  "category": "ENTERTAINMENT"
+ }
+}
