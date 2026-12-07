@@ -30,3 +30,4 @@ The daily run adds new ones here when it finds channels with fast-growing Shorts
 - TinyBits (992K subs) | 'What If Students Could Give Teachers Homework Too?' 2,090,285 in 3 days, 3,628 comments (vidIQ 2026-12-04); school role-reversal What If, huge comment rate | added 2026-12-04
 - 2026-12-05 check: no new channel added; vidIQ leaders were TinyBits again (3.1M) and one-off channels (Roy Redd one eye 1.01M, LowPolyPaws cat 466K, WhatIfsnippetss 'couldn't laughing' 112K at 93 subs).
 - 2026-12-06 check: no new channel added; DMengBB (5.4K subs) seen again 12-05/12-06 (snail shell 243K, become anyone you touch 48K) but it is a re-cut cartoon edit format, not original; Kyreblx Gojo now 1.69M (Roblox fandom, outside lane).
+- 2026-12-07 check: no new channel added; Shail (1.71M subs) 'If you could make people forget' 1.56M (12-01) is a big general channel, one-off in this lane; Roy Redd one eye now 1.72M; TinyBits school 581K on a re-post.
