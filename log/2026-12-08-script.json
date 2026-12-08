@@ -1,0 +1,679 @@
+{
+ "keyword": "ant",
+ "hook": {
+  "screen": "ANT SIZE",
+  "text": "What if you were ant-sized, but only for 24 hours?",
+  "shots": [
+   {
+    "bg": "ground",
+    "cam": "push",
+    "focus": [
+     0.5,
+     0.6
+    ],
+    "actors": [
+     {
+      "art": "1f45f",
+      "at": [
+       0.6,
+       0.08
+      ],
+      "to": [
+       0.6,
+       0.3
+      ],
+      "size": 0.45,
+      "ease": "in",
+      "over": 0.6,
+      "shake": 0.02
+     },
+     {
+      "art": "1f41c",
+      "at": [
+       0.78,
+       0.6
+      ],
+      "to": [
+       0.64,
+       0.6
+      ],
+      "size": 0.45,
+      "flip": true,
+      "ease": "linear",
+      "bob": 0.3
+     },
+     {
+      "art": "person",
+      "at": [
+       0.4,
+       0.62
+      ],
+      "size": 0.3,
+      "color": "#ffd21a",
+      "pose": "run",
+      "to": [
+       0.22,
+       0.62
+      ],
+      "ease": "linear",
+      "flip": true
+     },
+     {
+      "art": "1f4a7",
+      "at": [
+       0.2,
+       -0.1
+      ],
+      "to": [
+       0.25,
+       0.5
+      ],
+      "size": 0.18,
+      "ease": "in",
+      "delay": 0.3,
+      "over": 0.5
+     }
+    ],
+    "fx": [
+     {
+      "name": "freeze",
+      "t": 0.0,
+      "amount": 0.1
+     }
+    ]
+   }
+  ]
+ },
+ "beats": [
+  {
+   "text": "Hour one. A single raindrop knocks you flat. Then your own dog sniffs you like a snack.",
+   "shots": [
+    {
+     "bg": "storm",
+     "cam": "tilt_down",
+     "pop": "SPLASH",
+     "actors": [
+      {
+       "art": "person",
+       "at": [
+        0.5,
+        0.66
+       ],
+       "size": 0.3,
+       "color": "#ffd21a",
+       "pose": "fall",
+       "rot": 20,
+       "shake": 0.03
+      },
+      {
+       "art": "1f4a7",
+       "at": [
+        0.5,
+        -0.2
+       ],
+       "to": [
+        0.5,
+        0.5
+       ],
+       "size": 0.42,
+       "ease": "in",
+       "over": 0.45
+      }
+     ],
+     "fx": [
+      "rain",
+      {
+       "name": "shockwave",
+       "t": 0.45,
+       "at": [
+        0.5,
+        0.55
+       ]
+      }
+     ]
+    },
+    {
+     "bg": "city_day",
+     "cam": "pan_l",
+     "pop": "GOOD BOY?",
+     "actors": [
+      {
+       "art": "1f415",
+       "at": [
+        1.1,
+        0.6
+       ],
+       "to": [
+        0.62,
+        0.6
+       ],
+       "size": 0.45,
+       "flip": true,
+       "ease": "out",
+       "over": 0.6
+      },
+      {
+       "art": "person",
+       "at": [
+        0.35,
+        0.7
+       ],
+       "size": 0.26,
+       "color": "#ffd21a",
+       "pose": "run",
+       "to": [
+        0.12,
+        0.7
+       ],
+       "ease": "linear",
+       "flip": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Hour six, wind throws you off the table. You land. Not one scratch. Tiny bodies barely feel a fall.",
+   "shots": [
+    {
+     "bg": "sky_day",
+     "cam": "tilt_down",
+     "pop": "WHOOSH",
+     "actors": [
+      {
+       "art": "person",
+       "at": [
+        0.3,
+        0.1
+       ],
+       "size": 0.3,
+       "color": "#ffd21a",
+       "pose": "fall",
+       "to": [
+        0.6,
+        0.85
+       ],
+       "spin": 120,
+       "ease": "in"
+      }
+     ],
+     "fx": [
+      "debris",
+      "speedlines"
+     ]
+    },
+    {
+     "bg": "ground",
+     "cam": "pull",
+     "pop": "ZERO DAMAGE",
+     "actors": [
+      {
+       "art": "person",
+       "at": [
+        0.5,
+        0.62
+       ],
+       "size": 0.36,
+       "color": "#ffd21a",
+       "pose": "arms_up",
+       "bob": 0.4
+      },
+      {
+       "art": "2728",
+       "at": [
+        0.5,
+        0.5
+       ],
+       "to": [
+        0.5,
+        0.2
+       ],
+       "size": 0.08,
+       "count": 5,
+       "spread": 0.6,
+       "spin": 90,
+       "ease": "out"
+      }
+     ],
+     "fx": [
+      {
+       "name": "shockwave",
+       "t": 0.0,
+       "at": [
+        0.5,
+        0.72
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Hour twelve, you ride a bee across the whole town. No bus. No traffic. Just wind.",
+   "shots": [
+    {
+     "bg": "city_night",
+     "cam": "pan_r",
+     "pop": "BEE TAXI",
+     "actors": [
+      {
+       "art": "1f41d",
+       "at": [
+        -0.1,
+        0.5
+       ],
+       "to": [
+        1.1,
+        0.35
+       ],
+       "size": 0.42,
+       "bob": 0.5,
+       "ease": "linear"
+      },
+      {
+       "art": "person",
+       "at": [
+        -0.1,
+        0.38
+       ],
+       "size": 0.25,
+       "color": "#ffd21a",
+       "pose": "arms_up",
+       "to": [
+        1.1,
+        0.23
+       ],
+       "ease": "linear"
+      }
+     ],
+     "fx": [
+      "speedlines"
+     ]
+    },
+    {
+     "bg": "sunset",
+     "cam": "push",
+     "pop": "SKY ROUTE",
+     "actors": [
+      {
+       "art": "1f697",
+       "at": [
+        0.1,
+        0.74
+       ],
+       "size": 0.16,
+       "shake": 0.02
+      },
+      {
+       "art": "1f697",
+       "at": [
+        0.30000000000000004,
+        0.74
+       ],
+       "size": 0.16,
+       "shake": 0.02
+      },
+      {
+       "art": "1f697",
+       "at": [
+        0.5,
+        0.74
+       ],
+       "size": 0.16,
+       "shake": 0.02
+      },
+      {
+       "art": "1f697",
+       "at": [
+        0.7000000000000001,
+        0.74
+       ],
+       "size": 0.16,
+       "shake": 0.02
+      },
+      {
+       "art": "1f697",
+       "at": [
+        0.9,
+        0.74
+       ],
+       "size": 0.16,
+       "shake": 0.02
+      },
+      {
+       "art": "1f41d",
+       "at": [
+        0.2,
+        0.3
+       ],
+       "to": [
+        0.75,
+        0.25
+       ],
+       "size": 0.36,
+       "bob": 0.6
+      },
+      {
+       "art": "person",
+       "at": [
+        0.2,
+        0.18
+       ],
+       "size": 0.25,
+       "color": "#ffd21a",
+       "pose": "arms_up",
+       "to": [
+        0.75,
+        0.13
+       ]
+      }
+     ],
+     "fx": [
+      "stars_streak"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Hour twenty three, ten thousand ants carry you home like their king. You look down, and you wonder,",
+   "shots": [
+    {
+     "bg": "desert",
+     "cam": "pull",
+     "counter": {
+      "from": 0,
+      "to": 10000,
+      "unit": "ants"
+     },
+     "actors": [
+      {
+       "art": "1f41c",
+       "at": [
+        0.42,
+        0.7
+       ],
+       "to": [
+        0.27,
+        0.7
+       ],
+       "size": 0.13,
+       "bob": 0.6
+      },
+      {
+       "art": "1f41c",
+       "at": [
+        0.51,
+        0.72
+       ],
+       "to": [
+        0.36,
+        0.72
+       ],
+       "size": 0.13,
+       "bob": 0.6
+      },
+      {
+       "art": "1f41c",
+       "at": [
+        0.6,
+        0.7
+       ],
+       "to": [
+        0.45,
+        0.7
+       ],
+       "size": 0.13,
+       "bob": 0.6
+      },
+      {
+       "art": "1f41c",
+       "at": [
+        0.69,
+        0.72
+       ],
+       "to": [
+        0.54,
+        0.72
+       ],
+       "size": 0.13,
+       "bob": 0.6
+      },
+      {
+       "art": "1f41c",
+       "at": [
+        0.1,
+        0.84
+       ],
+       "to": [
+        0.0,
+        0.84
+       ],
+       "size": 0.1,
+       "bob": 0.5
+      },
+      {
+       "art": "1f41c",
+       "at": [
+        0.30000000000000004,
+        0.84
+       ],
+       "to": [
+        0.2,
+        0.84
+       ],
+       "size": 0.1,
+       "bob": 0.5
+      },
+      {
+       "art": "1f41c",
+       "at": [
+        0.5,
+        0.84
+       ],
+       "to": [
+        0.4,
+        0.84
+       ],
+       "size": 0.1,
+       "bob": 0.5
+      },
+      {
+       "art": "1f41c",
+       "at": [
+        0.7000000000000001,
+        0.84
+       ],
+       "to": [
+        0.6000000000000001,
+        0.84
+       ],
+       "size": 0.1,
+       "bob": 0.5
+      },
+      {
+       "art": "1f41c",
+       "at": [
+        0.9,
+        0.84
+       ],
+       "to": [
+        0.8,
+        0.84
+       ],
+       "size": 0.1,
+       "bob": 0.5
+      },
+      {
+       "art": "1f41c",
+       "at": [
+        1.1,
+        0.84
+       ],
+       "to": [
+        1.0,
+        0.84
+       ],
+       "size": 0.1,
+       "bob": 0.5
+      },
+      {
+       "art": "person",
+       "at": [
+        0.6,
+        0.58
+       ],
+       "size": 0.3,
+       "color": "#ffd21a",
+       "pose": "arms_up",
+       "to": [
+        0.45,
+        0.58
+       ],
+       "bob": 0.3
+      },
+      {
+       "art": "1f451",
+       "at": [
+        0.6,
+        0.4
+       ],
+       "to": [
+        0.45,
+        0.4
+       ],
+       "size": 0.09,
+       "enter": "pop",
+       "appear": 0.3
+      }
+     ],
+     "fx": [
+      "dust"
+     ]
+    },
+    {
+     "bg": "sky_night",
+     "cam": "push",
+     "w": 1.1,
+     "actors": [
+      {
+       "art": "1f41c",
+       "at": [
+        0.1,
+        0.74
+       ],
+       "to": [
+        0.05,
+        0.74
+       ],
+       "size": 0.1,
+       "bob": 0.5
+      },
+      {
+       "art": "1f41c",
+       "at": [
+        0.26,
+        0.74
+       ],
+       "to": [
+        0.21000000000000002,
+        0.74
+       ],
+       "size": 0.1,
+       "bob": 0.5
+      },
+      {
+       "art": "1f41c",
+       "at": [
+        0.42000000000000004,
+        0.74
+       ],
+       "to": [
+        0.37,
+        0.74
+       ],
+       "size": 0.1,
+       "bob": 0.5
+      },
+      {
+       "art": "1f41c",
+       "at": [
+        0.58,
+        0.74
+       ],
+       "to": [
+        0.53,
+        0.74
+       ],
+       "size": 0.1,
+       "bob": 0.5
+      },
+      {
+       "art": "1f41c",
+       "at": [
+        0.74,
+        0.74
+       ],
+       "to": [
+        0.6900000000000001,
+        0.74
+       ],
+       "size": 0.1,
+       "bob": 0.5
+      },
+      {
+       "art": "1f41c",
+       "at": [
+        0.9,
+        0.74
+       ],
+       "to": [
+        0.8500000000000001,
+        0.74
+       ],
+       "size": 0.1,
+       "bob": 0.5
+      },
+      {
+       "art": "person",
+       "at": [
+        0.5,
+        0.5
+       ],
+       "size": 0.4,
+       "color": "#ffd21a",
+       "pose": "stand",
+       "bob": 0.2
+      },
+      {
+       "art": "1f914",
+       "at": [
+        0.5,
+        0.28
+       ],
+       "size": 0.1,
+       "enter": "pop",
+       "appear": 0.3,
+       "bob": 0.4
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "ask": "Would you shrink for a day? YES or NO",
+ "youtube": {
+  "title": "What If You Shrank to Ant Size for 24 Hours? #shorts",
+  "description": "Would you shrink for a day? YES or NO\nWhat if you were ant-sized, but only for 24 hours? A raindrop, your dog, a bee taxi, an ant army... New What If every day.\n#whatif #whatifyou #ant #shrink #shorts",
+  "tags": [
+   "what if",
+   "what if you",
+   "ant",
+   "ant size",
+   "shrink",
+   "what if you shrank",
+   "funny what if",
+   "shorts"
+  ],
+  "category": "ENTERTAINMENT"
+ }
+}
