@@ -1,0 +1,815 @@
+{
+ "keyword": "gold",
+ "hook": {
+  "screen": "GOLD TOUCH",
+  "text": "What if, for 24 hours, everything you touch turns gold?",
+  "shots": [
+   {
+    "bg": "city_day",
+    "cam": "push",
+    "focus": [
+     0.45,
+     0.55
+    ],
+    "actors": [
+     {
+      "art": "1f333",
+      "at": [
+       0.62,
+       0.5
+      ],
+      "size": 0.45,
+      "glow": "#ffc400",
+      "shake": 0.01
+     },
+     {
+      "art": "1fa99",
+      "at": [
+       0.62,
+       0.42
+      ],
+      "size": 0.11,
+      "to": [
+       0.62,
+       0.12
+      ],
+      "count": 10,
+      "spread": 0.7,
+      "spin": 180,
+      "ease": "out"
+     },
+     {
+      "art": "1f4b0",
+      "at": [
+       0.75,
+       0.7
+      ],
+      "size": 0.14,
+      "shake": 0.02
+     },
+     {
+      "art": "2728",
+      "at": [
+       0.62,
+       0.45
+      ],
+      "size": 0.08,
+      "count": 5,
+      "spread": 0.4,
+      "spin": 120,
+      "bob": 0.5
+     },
+     {
+      "art": "person",
+      "at": [
+       0.36,
+       0.62
+      ],
+      "size": 0.36,
+      "color": "#ffd21a",
+      "pose": "arms_up",
+      "to": [
+       0.42,
+       0.62
+      ],
+      "ease": "out",
+      "over": 0.4
+     },
+     {
+      "art": "person",
+      "at": [
+       0.12,
+       0.66
+      ],
+      "size": 0.2,
+      "color": "#3a7bd5",
+      "pose": "arms_up",
+      "shake": 0.02
+     },
+     {
+      "art": "person",
+      "at": [
+       0.88,
+       0.66
+      ],
+      "size": 0.2,
+      "color": "#e2231a",
+      "pose": "arms_up",
+      "flip": true,
+      "shake": 0.02
+     }
+    ],
+    "fx": [
+     {
+      "name": "flash",
+      "t": 0.12,
+      "amount": 0.3,
+      "color": "#fff1a8"
+     }
+    ]
+   }
+  ]
+ },
+ "beats": [
+  {
+   "text": "Minute one, you grab your phone. Gold now. Heavy as a brick.",
+   "shots": [
+    {
+     "bg": "sky_night",
+     "cam": "tilt_down",
+     "pop": "NO SIGNAL",
+     "actors": [
+      {
+       "art": "person",
+       "at": [
+        0.4,
+        0.62
+       ],
+       "size": 0.4,
+       "color": "#ffd21a",
+       "pose": "stand"
+      },
+      {
+       "art": "1f4f1",
+       "at": [
+        0.6,
+        0.45
+       ],
+       "size": 0.3,
+       "glow": "#ffc400",
+       "rot": -15,
+       "shake": 0.02
+      },
+      {
+       "art": "2728",
+       "at": [
+        0.6,
+        0.45
+       ],
+       "size": 0.07,
+       "count": 4,
+       "spread": 0.3,
+       "spin": 150
+      }
+     ],
+     "fx": [
+      "embers"
+     ]
+    },
+    {
+     "bg": "ground",
+     "cam": "static",
+     "counter": {
+      "from": 0,
+      "to": 2,
+      "unit": "kg",
+      "decimals": 0
+     },
+     "actors": [
+      {
+       "art": "1f9f1",
+       "at": [
+        0.3,
+        0.68
+       ],
+       "size": 0.26
+      },
+      {
+       "art": "1f4f1",
+       "at": [
+        0.65,
+        0.1
+       ],
+       "size": 0.24,
+       "to": [
+        0.65,
+        0.68
+       ],
+       "glow": "#ffc400",
+       "ease": "in",
+       "over": 0.35
+      },
+      {
+       "art": "person",
+       "at": [
+        0.86,
+        0.64
+       ],
+       "size": 0.28,
+       "color": "#ffd21a",
+       "pose": "arms_up",
+       "flip": true,
+       "shake": 0.02
+      }
+     ],
+     "fx": [
+      {
+       "name": "shockwave",
+       "t": 0.36,
+       "at": [
+        0.65,
+        0.74
+       ]
+      },
+      {
+       "name": "dust",
+       "t": 0.36
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Hour two, you lean on a car. Gold is two and a half times heavier than steel. Pop. Pop. Pop.",
+   "shots": [
+    {
+     "bg": "city_night",
+     "cam": "pan_r",
+     "pop": "2.5X STEEL",
+     "actors": [
+      {
+       "art": "1f697",
+       "at": [
+        0.58,
+        0.64
+       ],
+       "size": 0.45,
+       "glow": "#ffc400"
+      },
+      {
+       "art": "2728",
+       "at": [
+        0.58,
+        0.58
+       ],
+       "size": 0.08,
+       "count": 6,
+       "spread": 0.5,
+       "spin": 150,
+       "bob": 0.4
+      },
+      {
+       "art": "person",
+       "at": [
+        0.2,
+        0.64
+       ],
+       "size": 0.34,
+       "color": "#ffd21a",
+       "pose": "stand",
+       "to": [
+        0.3,
+        0.64
+       ],
+       "over": 0.4
+      }
+     ]
+    },
+    {
+     "bg": "desert",
+     "cam": "push",
+     "pop": "4 FLATS",
+     "actors": [
+      {
+       "art": "1f697",
+       "at": [
+        0.5,
+        0.6
+       ],
+       "size": 0.48,
+       "to": [
+        0.5,
+        0.66
+       ],
+       "glow": "#ffc400",
+       "shake": 0.03,
+       "delay": 0.2,
+       "over": 0.6,
+       "ease": "in"
+      },
+      {
+       "art": "1f4a8",
+       "at": [
+        0.3,
+        0.7
+       ],
+       "size": 0.12,
+       "to": [
+        0.15,
+        0.66
+       ],
+       "count": 3,
+       "spread": 0.2,
+       "appear": 0.25
+      },
+      {
+       "art": "person",
+       "at": [
+        0.84,
+        0.64
+       ],
+       "size": 0.3,
+       "color": "#ffd21a",
+       "pose": "arms_up",
+       "flip": true
+      }
+     ],
+     "fx": [
+      {
+       "name": "crack",
+       "t": 0.3,
+       "at": [
+        0.5,
+        0.74
+       ],
+       "color": "#ffc400"
+      },
+      {
+       "name": "shake",
+       "t": 0.25
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Hour nine, ten thousand people line up around the block. Spoons. Bikes. Shoes.",
+   "shots": [
+    {
+     "bg": "sky_day",
+     "cam": "pull",
+     "counter": {
+      "from": 0,
+      "to": 10000,
+      "unit": "people"
+     },
+     "actors": [
+      {
+       "art": "person",
+       "at": [
+        0.38,
+        0.62
+       ],
+       "size": 0.14,
+       "color": "#3a7bd5",
+       "pose": "arms_up",
+       "bob": 0.4
+      },
+      {
+       "art": "person",
+       "at": [
+        0.47,
+        0.62
+       ],
+       "size": 0.14,
+       "color": "#e2231a",
+       "pose": "arms_up",
+       "bob": 0.4
+      },
+      {
+       "art": "person",
+       "at": [
+        0.56,
+        0.62
+       ],
+       "size": 0.14,
+       "color": "#2fa84f",
+       "pose": "arms_up",
+       "bob": 0.4
+      },
+      {
+       "art": "person",
+       "at": [
+        0.65,
+        0.62
+       ],
+       "size": 0.14,
+       "color": "#7a4bd5",
+       "pose": "arms_up",
+       "bob": 0.4
+      },
+      {
+       "art": "person",
+       "at": [
+        0.74,
+        0.62
+       ],
+       "size": 0.14,
+       "color": "#3a7bd5",
+       "pose": "arms_up",
+       "bob": 0.4
+      },
+      {
+       "art": "person",
+       "at": [
+        0.83,
+        0.62
+       ],
+       "size": 0.14,
+       "color": "#e2231a",
+       "pose": "arms_up",
+       "bob": 0.4
+      },
+      {
+       "art": "person",
+       "at": [
+        0.92,
+        0.62
+       ],
+       "size": 0.14,
+       "color": "#2fa84f",
+       "pose": "arms_up",
+       "bob": 0.4
+      },
+      {
+       "art": "person",
+       "at": [
+        0.3,
+        0.72
+       ],
+       "size": 0.16,
+       "color": "#e2231a",
+       "pose": "stand",
+       "bob": 0.3
+      },
+      {
+       "art": "person",
+       "at": [
+        0.39,
+        0.72
+       ],
+       "size": 0.16,
+       "color": "#2fa84f",
+       "pose": "stand",
+       "bob": 0.3
+      },
+      {
+       "art": "person",
+       "at": [
+        0.48,
+        0.72
+       ],
+       "size": 0.16,
+       "color": "#7a4bd5",
+       "pose": "stand",
+       "bob": 0.3
+      },
+      {
+       "art": "person",
+       "at": [
+        0.5700000000000001,
+        0.72
+       ],
+       "size": 0.16,
+       "color": "#3a7bd5",
+       "pose": "stand",
+       "bob": 0.3
+      },
+      {
+       "art": "person",
+       "at": [
+        0.6599999999999999,
+        0.72
+       ],
+       "size": 0.16,
+       "color": "#e2231a",
+       "pose": "stand",
+       "bob": 0.3
+      },
+      {
+       "art": "person",
+       "at": [
+        0.75,
+        0.72
+       ],
+       "size": 0.16,
+       "color": "#2fa84f",
+       "pose": "stand",
+       "bob": 0.3
+      },
+      {
+       "art": "person",
+       "at": [
+        0.8400000000000001,
+        0.72
+       ],
+       "size": 0.16,
+       "color": "#7a4bd5",
+       "pose": "stand",
+       "bob": 0.3
+      },
+      {
+       "art": "person",
+       "at": [
+        0.9299999999999999,
+        0.72
+       ],
+       "size": 0.16,
+       "color": "#3a7bd5",
+       "pose": "stand",
+       "bob": 0.3
+      },
+      {
+       "art": "person",
+       "at": [
+        0.25,
+        0.84
+       ],
+       "size": 0.18,
+       "color": "#2fa84f",
+       "pose": "stand",
+       "bob": 0.3
+      },
+      {
+       "art": "person",
+       "at": [
+        0.35,
+        0.84
+       ],
+       "size": 0.18,
+       "color": "#7a4bd5",
+       "pose": "stand",
+       "bob": 0.3
+      },
+      {
+       "art": "person",
+       "at": [
+        0.45,
+        0.84
+       ],
+       "size": 0.18,
+       "color": "#3a7bd5",
+       "pose": "stand",
+       "bob": 0.3
+      },
+      {
+       "art": "person",
+       "at": [
+        0.55,
+        0.84
+       ],
+       "size": 0.18,
+       "color": "#e2231a",
+       "pose": "stand",
+       "bob": 0.3
+      },
+      {
+       "art": "person",
+       "at": [
+        0.65,
+        0.84
+       ],
+       "size": 0.18,
+       "color": "#2fa84f",
+       "pose": "stand",
+       "bob": 0.3
+      },
+      {
+       "art": "person",
+       "at": [
+        0.75,
+        0.84
+       ],
+       "size": 0.18,
+       "color": "#7a4bd5",
+       "pose": "stand",
+       "bob": 0.3
+      },
+      {
+       "art": "person",
+       "at": [
+        0.8500000000000001,
+        0.84
+       ],
+       "size": 0.18,
+       "color": "#3a7bd5",
+       "pose": "stand",
+       "bob": 0.3
+      },
+      {
+       "art": "person",
+       "at": [
+        0.9500000000000001,
+        0.84
+       ],
+       "size": 0.18,
+       "color": "#e2231a",
+       "pose": "stand",
+       "bob": 0.3
+      },
+      {
+       "art": "person",
+       "at": [
+        0.14,
+        0.66
+       ],
+       "size": 0.36,
+       "color": "#ffd21a",
+       "pose": "arms_up",
+       "bob": 0.3
+      }
+     ],
+     "fx": [
+      "dust"
+     ]
+    },
+    {
+     "bg": "sunset",
+     "cam": "tilt_up",
+     "pop": "MAKE IT GOLD",
+     "actors": [
+      {
+       "art": "person",
+       "at": [
+        0.5,
+        0.66
+       ],
+       "size": 0.34,
+       "color": "#ffd21a",
+       "pose": "arms_up"
+      },
+      {
+       "art": "1f944",
+       "at": [
+        0.05,
+        0.2
+       ],
+       "size": 0.14,
+       "to": [
+        0.42,
+        0.55
+       ],
+       "spin": 200,
+       "ease": "in",
+       "over": 0.5
+      },
+      {
+       "art": "1f6b2",
+       "at": [
+        1.0,
+        0.3
+       ],
+       "size": 0.24,
+       "to": [
+        0.62,
+        0.55
+       ],
+       "spin": 60,
+       "ease": "in",
+       "delay": 0.2,
+       "over": 0.5
+      },
+      {
+       "art": "1f45f",
+       "at": [
+        0.2,
+        -0.1
+       ],
+       "size": 0.15,
+       "to": [
+        0.5,
+        0.48
+       ],
+       "spin": 150,
+       "ease": "in",
+       "delay": 0.4,
+       "over": 0.45
+      },
+      {
+       "art": "2728",
+       "at": [
+        0.5,
+        0.5
+       ],
+       "size": 0.07,
+       "count": 5,
+       "spread": 0.5,
+       "spin": 150,
+       "appear": 0.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Hour twenty three, there's so much gold it's cheaper than dirt. And the news asks the whole world,",
+   "shots": [
+    {
+     "bg": "storm",
+     "cam": "tilt_down",
+     "pop": "PRICE CRASH",
+     "actors": [
+      {
+       "art": "1fa99",
+       "at": [
+        0.5,
+        -0.1
+       ],
+       "size": 0.12,
+       "to": [
+        0.5,
+        0.85
+       ],
+       "count": 12,
+       "spread": 0.9,
+       "spin": 200,
+       "ease": "in"
+      },
+      {
+       "art": "1f4c9",
+       "at": [
+        0.72,
+        0.32
+       ],
+       "size": 0.3,
+       "shake": 0.02,
+       "enter": "pop"
+      },
+      {
+       "art": "person",
+       "at": [
+        0.32,
+        0.64
+       ],
+       "size": 0.34,
+       "color": "#ffd21a",
+       "pose": "stand",
+       "bob": 0.2
+      }
+     ],
+     "fx": [
+      "rain"
+     ]
+    },
+    {
+     "bg": "city_night",
+     "cam": "push",
+     "w": 1.1,
+     "actors": [
+      {
+       "art": "1f4fa",
+       "at": [
+        0.5,
+        0.36
+       ],
+       "size": 0.42,
+       "enter": "pop",
+       "shake": 0.01
+      },
+      {
+       "art": "person",
+       "at": [
+        0.5,
+        0.78
+       ],
+       "size": 0.14,
+       "color": "#7a4bd5",
+       "pose": "arms_up",
+       "count": 10,
+       "spread": 0.9,
+       "bob": 0.3
+      },
+      {
+       "art": "person",
+       "at": [
+        0.5,
+        0.66
+       ],
+       "size": 0.28,
+       "color": "#ffd21a",
+       "pose": "stand",
+       "bob": 0.2
+      }
+     ],
+     "fx": [
+      {
+       "name": "shockwave",
+       "t": 0.1,
+       "at": [
+        0.5,
+        0.36
+       ],
+       "color": "#ffc400"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "ask": "Would you take this power? YES or NO",
+ "youtube": {
+  "title": "What If You Turned Everything Gold for 24 Hours? #shorts",
+  "description": "Would you take this power? YES or NO\nWhat if, for 24 hours, everything you touch turns gold? Your phone, a car, ten thousand people in line... New What If every day.\n#whatif #whatifyou #gold #superpower #shorts",
+  "tags": [
+   "what if",
+   "what if you",
+   "gold",
+   "golden touch",
+   "everything turns to gold",
+   "superpower",
+   "funny what if",
+   "shorts"
+  ],
+  "category": "ENTERTAINMENT"
+ }
+}
